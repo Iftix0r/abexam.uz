@@ -17,8 +17,7 @@ like the rest of the raw pack.
 
 The reading PDFs have no blank lines between paragraphs, so each passage is
 split before the opening words of its paragraphs, and the source's obvious
-typos are corrected.  Mock 20 is written only once the Ideal homes PDF is in
-the pack.
+typos are corrected.
 """
 from __future__ import annotations
 
@@ -74,10 +73,12 @@ def passage(title, raw, starts, fixes=(), subtitle=""):
     return "".join(out)
 
 
-def lettered(title, raw, letters, fixes=()):
+def lettered(title, raw, letters, fixes=(), subtitle=""):
     """Sections that start with their letter ("A " or "A. ") at the margin."""
     parts = re.split(rf"^\s*([{letters}])\.?\s+(?=[A-Z])", raw.strip(), flags=re.M)
     out = [f"<h2>{html.escape(title)}</h2>"]
+    if subtitle:
+        out.append(f"<p><em>{html.escape(subtitle)}</em></p>")
     bodies = fix("\n".join(clean(body) for body in parts[2::2]), fixes).split("\n")
     for letter, body in zip(parts[1::2], bodies):
         out.append(f"<p><strong>{letter}</strong>&nbsp;&nbsp;{html.escape(body)}</p>")
@@ -611,7 +612,62 @@ def reading20_notes():
 
 def ideal_homes():
     """Reading Passage 2 of Mock 20: (content HTML, questions 14-26, notes)."""
-    raise NotImplementedError(f"{IDEAL_HOMES.name} is not in the pack yet")
+    raw = between(pdf_text(IDEAL_HOMES.name), "New ideas and some old ones", "Questions 14 - 18")
+    raw = raw.replace("lOMoARcPSD|37665826", "")  # document-site watermark
+    content = lettered("Ideal Homes", raw, "A-K", [
+        ("5'C hotter", "5°C hotter"),
+        ("moder insanity", "modern insanity"),
+        ("by 3'C", "by 3°C"),
+        ("by SUS 170 million", "by US$170 million"),
+        ("air- conditioning systems", "air-conditioning systems"),
+        ("in modem buildings", "in modern buildings"),
+        ("building design, Meny buildings", "building design. Many buildings"),
+        ("sucha8 stone", "such as stone"),
+        ("palm-tree fronds, The buildings", "palm-tree fronds. The buildings"),
+        ("museum piece. But there are exceptions, Jordan", "museum pieces. But there are exceptions. Jordan"),
+        ("desert cold in winter", "desert cold in winter."),
+        ("one such material: As the Dutch", "one such material. As the Dutch"),
+        ("version, brick, Clay blocks", "version, brick. Clay blocks"),
+        ("ordinary brick Moreover", "ordinary brick. Moreover"),
+        ("is an example, In 1983", "is an example. In 1983"),
+        ("to loge no more than60 kilowatt- hours per square more over the year To meet",
+         "to lose no more than 60 kilowatt-hours per square metre over the year. To meet"),
+        ("let in invisible light", "let in visible light"),
+        ("400,000people", "400,000 people"),
+        ("double- glazed", "double-glazed"),
+        ("perfect design,' says Davis", "perfect design,\" says Davis"),
+    ], subtitle="New ideas and some old ones")
+
+    qs = []
+    add(qs, 14, [
+        "reasons why a particular construction material is advantageous",
+        "an example of a construction design which benefits domestic interaction",
+        "a description of a house that is ventilated from below",
+        "an example of self-sufficient energy supply",
+        "suggested methods of reducing temperatures in a city",
+    ], "GEAJC",
+        "[Ideal Homes] Which paragraph contains the following information? Write the correct letter, A–K.",
+        [(c, f"Paragraph {c}") for c in "ABCDEFGHIJK"], "matching")
+    ideas = letters("ABCDEFG", [
+        "The choice of a certain construction material can have a socio-economic impact.",
+        "Throughout the world, people are rejecting traditional housing design in order to appear modern.",
+        "Houses should not only meet people's physical needs but also their social and psychological needs.",
+        "Traditional knowledge can be superior to modern knowledge.",
+        "There is an innovation that can save costs on both air-conditioning and heating.",
+        "Solar energy can meet the energy needs of people living in villages in developing countries.",
+        "There is a very simple solution that can save on the cost of air-conditioning.",
+    ])
+    add(qs, 19, ["Muhammad Peter Davis", "Arthur Rosenfeld", "R van der Ley", "Amory Lovins"], "DGAE",
+        "Match each person with the correct idea, A–G.", ideas, "matching")
+    add(qs, 23, [
+        "The air temperature in modern Malaysian houses is lower than the air temperature outside.",
+        "The construction industry is more to blame than transport for global warming.",
+        "The use of wind towers for cooling is widespread in the Middle East today.",
+        "The 'super-windows' promoted by Amory Lovins can be installed at low cost.",
+    ], ["FALSE", "TRUE", "FALSE", "NOT GIVEN"],
+        "Do the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.",
+        TFNG)
+    return content, qs, {}
 
 
 # --------------------------------------------------------------------------
