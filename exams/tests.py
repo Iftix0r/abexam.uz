@@ -1,3 +1,4 @@
+import html
 import io
 import json
 import re
@@ -544,6 +545,60 @@ class SeedTestlar7Tests(TestCase):
             resp = self.client.get(reverse('exams:take_exam', args=[exam.pk]))
             self.assertEqual(resp.status_code, 200)
             self.assertNotRegex(resp.content.decode(), r'\[\[\d+\]\]')
+
+
+    def test_seed_testlar15_full_mocks(self):
+        """TESTLAR/15 supplies Mock 21 and 22 (Mock 19/20 come from TESTLAR/14)."""
+        from django.core.management import call_command
+
+        expected = {
+            # Birdseye: 8 paragraphs; invasive species A-H; Asian space A-F.
+            21: {'titles': ('Clarence Birdseye', 'The impact of invasive species', 'Asian space'),
+                 'paragraphs': 8 + 8 + 6, 'listening_notes': {'1', '31'}, 'reading_notes': {'1', '24'},
+                 'images': {'17'}, 'pairs': {20: 'D/E', 21: 'D/E', 22: 'B/D', 23: 'B/D'}},
+            # Each passage has a subtitle; survivor 8, Ideal Homes A-K, Mind 7.
+            22: {'titles': ("A survivor's story", 'Ideal Homes', 'Mapping the Mind'),
+                 'paragraphs': 9 + 12 + 8, 'listening_notes': {'1', '31'}, 'reading_notes': {'8'},
+                 'images': set(), 'pairs': {}},
+        }
+        user = User.objects.create_user('student15', password='pw')
+        self.client.force_login(user)
+        for number, spec in expected.items():
+            call_command('seed_cambridge', file=f'data/cambridge/ielts_full_mock_test_{number}.json', stdout=io.StringIO())
+            exam = Exam.objects.get(title=f'IELTS Full Mock Test {number}')
+            listening, reading, writing = exam.sections.order_by('order')
+            self.assertEqual(listening.questions.count(), 40)
+            self.assertEqual(reading.questions.count(), 40)
+            self.assertEqual(writing.questions.count(), 2)
+            self.assertEqual(reading.content.count('<h2>'), 3)
+            for title in spec['titles']:
+                self.assertIn(html.escape(title), reading.content)
+            self.assertEqual(reading.content.count('<p>'), spec['paragraphs'])
+            self.assertNotIn('<p></p>', reading.content)
+            self.assertTrue(listening.audio_file.name.endswith(f'listening{number}.mp3'))
+            self.assertEqual(set(listening.extra_data['notes']), spec['listening_notes'])
+            self.assertEqual(set(reading.extra_data['notes']), spec['reading_notes'])
+            self.assertEqual(set(listening.extra_data.get('question_images') or {}), spec['images'])
+            for section in (listening, reading):
+                orders = set(section.questions.values_list('order', flat=True))
+                for template in section.extra_data['notes'].values():
+                    for gap in re.findall(r'\[\[(\d+)\]\]', template):
+                        self.assertIn(int(gap), orders)
+            for order, answer in spec['pairs'].items():
+                self.assertEqual(reading.questions.get(order=order).correct_answer, answer)
+            self.assertTrue(writing.image)
+
+            mark_exam_unlocked(user.pk, exam.pk)
+            resp = self.client.get(reverse('exams:take_exam', args=[exam.pk]))
+            self.assertEqual(resp.status_code, 200)
+            self.assertNotRegex(resp.content.decode(), r'\[\[\d+\]\]')
+
+        # Listening "Choose TWO" pairs in Mock 22 share one slash answer.
+        listening22 = Exam.objects.get(title='IELTS Full Mock Test 22').sections.get(order=1)
+        self.assertEqual(
+            list(listening22.questions.filter(order__in=(27, 28, 29, 30)).values_list('correct_answer', flat=True)),
+            ['B/D', 'B/D', 'B/E', 'B/E'],
+        )
 
 
 class QuestionHeadingTests(TestCase):

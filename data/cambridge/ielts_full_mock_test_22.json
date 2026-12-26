@@ -1,0 +1,2012 @@
+{
+  "title": "IELTS Full Mock Test 22",
+  "description": "To‘liq IELTS Academic mock test: Listening, Reading va Writing.",
+  "exam_type": "mock",
+  "price": 0,
+  "duration_minutes": 170,
+  "is_active": true,
+  "sections": [
+    {
+      "title": "Listening",
+      "section_type": "listening",
+      "order": 1,
+      "duration_minutes": 40,
+      "audio_file": "../../TESTLAR/15/listening22.mp3",
+      "notes": {
+        "1": "<p><strong>Location</strong></p>\n<ul><li>[[1]] Island</li></ul>\n<p><strong>Start date</strong></p>\n<ul><li>[[2]]</li></ul>\n<p><strong>Available jobs</strong></p>\n<ul><li>Vacancy 1: Calypso Bistro – working as a [[3]]; no experience needed</li>\n<li>Vacancy 2: Guest Liaison – must be able to [[4]]</li>\n<li>Vacancy 3: Activities staff – help with games and water sports; need experience with [[5]]</li>\n<li>Vacancy 4: In reception – as a porter; must be able to [[6]]</li></ul>\n<p><strong>Benefits</strong></p>\n<ul><li>For all jobs, there is free [[7]]</li>\n<li>[[8]] are provided</li></ul>\n<p><strong>Interview</strong></p>\n<ul><li>to be held on [[9]] at 2 p.m.</li>\n<li>bring a CV and a [[10]]</li></ul>",
+        "31": "<p><strong>Section one</strong></p>\n<ul><li>First, identify the monument and justify your choice</li>\n<li>Comment on the [[31]] of the monument</li>\n<li>Add information about its: geographical location; [[32]] significance; historical context</li>\n<li>Illustrate assignment with: [[33]]; photos (with captions)</li>\n<li>End with: record of architect's achievements</li></ul>\n<p><strong>Section two: Design and construction</strong></p>\n<ul><li>The [[34]] of any particular style on the design</li>\n<li>The [[35]] used in construction</li>\n<li>Specialist [[36]] required</li></ul>\n<p><strong>Section three: Assessment of design</strong></p>\n<ul><li>Content should include: personal assessment; results of your survey</li>\n<li>Use personal assessment and survey to consider:\n<ul><li>the [[37]] for building the monument</li>\n<li>the monument's [[38]] effect on members of the public</li>\n<li>how well the monument suits its [[39]]</li></ul></li></ul>\n<p><strong>Remember!</strong> Credit given for good [[40]]</p>"
+      },
+      "content": "",
+      "questions": [
+        {
+          "order": 1,
+          "text": "[Holiday Job] Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.\nLocation: ___ Island",
+          "question_type": "gap_fill",
+          "correct_answer": "Jamieson",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 2,
+          "text": "Start date: ___",
+          "question_type": "gap_fill",
+          "correct_answer": "11th July/11 July/July 11/July 11th/11th of July/11.07",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 3,
+          "text": "Vacancy 1: Calypso Bistro – working as a ___",
+          "question_type": "gap_fill",
+          "correct_answer": "waiter",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 4,
+          "text": "Vacancy 2: Guest Liaison – must be able to ___",
+          "question_type": "gap_fill",
+          "correct_answer": "sing",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 5,
+          "text": "Vacancy 3: Activities staff – need experience with ___",
+          "question_type": "gap_fill",
+          "correct_answer": "children",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 6,
+          "text": "Vacancy 4: In reception – must be able to ___",
+          "question_type": "gap_fill",
+          "correct_answer": "drive",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 7,
+          "text": "For all jobs, there is free ___",
+          "question_type": "gap_fill",
+          "correct_answer": "transport",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 8,
+          "text": "___ are provided",
+          "question_type": "gap_fill",
+          "correct_answer": "meals",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 9,
+          "text": "Interview to be held on ___ at 2 p.m.",
+          "question_type": "gap_fill",
+          "correct_answer": "Thursday",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 10,
+          "text": "bring a CV and a ___",
+          "question_type": "gap_fill",
+          "correct_answer": "photo/photograph",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 11,
+          "text": "[The Tavy Point Walk] Choose the correct letter, A, B or C.\nThe walk is organised specifically for",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "extremely fit people"
+            },
+            {
+              "key": "B",
+              "text": "parents with their children"
+            },
+            {
+              "key": "C",
+              "text": "tourists unfamiliar with the local area"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 12,
+          "text": "The maximum number of people on the walk will be",
+          "question_type": "mcq",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "220"
+            },
+            {
+              "key": "B",
+              "text": "250"
+            },
+            {
+              "key": "C",
+              "text": "280"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 13,
+          "text": "The organisers will stop walkers taking part if they",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "arrive without a waterproof coat"
+            },
+            {
+              "key": "B",
+              "text": "are causing a lot of trouble"
+            },
+            {
+              "key": "C",
+              "text": "are unable to answer basic safety questions"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 14,
+          "text": "The walk was cancelled two years previously because of",
+          "question_type": "mcq",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "illness in the organising team"
+            },
+            {
+              "key": "B",
+              "text": "very stormy weather"
+            },
+            {
+              "key": "C",
+              "text": "problems getting people to help"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 15,
+          "text": "Badges can be obtained",
+          "question_type": "mcq",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "only when they have been ordered before the walk"
+            },
+            {
+              "key": "B",
+              "text": "immediately people have completed the whole walk"
+            },
+            {
+              "key": "C",
+              "text": "one week after the walk has finished"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 16,
+          "text": "What advice does Peter give about the following objects? Write the correct letter, A, B or C.\na pair of thick trousers",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Walkers are advised to have this"
+            },
+            {
+              "key": "B",
+              "text": "Walkers can have this, if they wish"
+            },
+            {
+              "key": "C",
+              "text": "Walkers are advised NOT to have this"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 17,
+          "text": "a mobile phone",
+          "question_type": "matching",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Walkers are advised to have this"
+            },
+            {
+              "key": "B",
+              "text": "Walkers can have this, if they wish"
+            },
+            {
+              "key": "C",
+              "text": "Walkers are advised NOT to have this"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 18,
+          "text": "a torch",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Walkers are advised to have this"
+            },
+            {
+              "key": "B",
+              "text": "Walkers can have this, if they wish"
+            },
+            {
+              "key": "C",
+              "text": "Walkers are advised NOT to have this"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 19,
+          "text": "something to drink",
+          "question_type": "matching",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Walkers are advised to have this"
+            },
+            {
+              "key": "B",
+              "text": "Walkers can have this, if they wish"
+            },
+            {
+              "key": "C",
+              "text": "Walkers are advised NOT to have this"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 20,
+          "text": "a rucksack",
+          "question_type": "matching",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Walkers are advised to have this"
+            },
+            {
+              "key": "B",
+              "text": "Walkers can have this, if they wish"
+            },
+            {
+              "key": "C",
+              "text": "Walkers are advised NOT to have this"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 21,
+          "text": "What do the students say about each of the following websites? Choose SIX answers from the box, A–H.\nNational Geographic",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "information is not freely accessible"
+            },
+            {
+              "key": "B",
+              "text": "too detailed for their purposes"
+            },
+            {
+              "key": "C",
+              "text": "contains a useful tool for users"
+            },
+            {
+              "key": "D",
+              "text": "convenient format"
+            },
+            {
+              "key": "E",
+              "text": "up-to-date information"
+            },
+            {
+              "key": "F",
+              "text": "difficult to navigate"
+            },
+            {
+              "key": "G",
+              "text": "some information is missing"
+            },
+            {
+              "key": "H",
+              "text": "useful historical information"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 22,
+          "text": "United Nations",
+          "question_type": "matching",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "information is not freely accessible"
+            },
+            {
+              "key": "B",
+              "text": "too detailed for their purposes"
+            },
+            {
+              "key": "C",
+              "text": "contains a useful tool for users"
+            },
+            {
+              "key": "D",
+              "text": "convenient format"
+            },
+            {
+              "key": "E",
+              "text": "up-to-date information"
+            },
+            {
+              "key": "F",
+              "text": "difficult to navigate"
+            },
+            {
+              "key": "G",
+              "text": "some information is missing"
+            },
+            {
+              "key": "H",
+              "text": "useful historical information"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 23,
+          "text": "Energy Information Administration",
+          "question_type": "matching",
+          "correct_answer": "G",
+          "options": [
+            {
+              "key": "A",
+              "text": "information is not freely accessible"
+            },
+            {
+              "key": "B",
+              "text": "too detailed for their purposes"
+            },
+            {
+              "key": "C",
+              "text": "contains a useful tool for users"
+            },
+            {
+              "key": "D",
+              "text": "convenient format"
+            },
+            {
+              "key": "E",
+              "text": "up-to-date information"
+            },
+            {
+              "key": "F",
+              "text": "difficult to navigate"
+            },
+            {
+              "key": "G",
+              "text": "some information is missing"
+            },
+            {
+              "key": "H",
+              "text": "useful historical information"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 24,
+          "text": "British Petroleum",
+          "question_type": "matching",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "information is not freely accessible"
+            },
+            {
+              "key": "B",
+              "text": "too detailed for their purposes"
+            },
+            {
+              "key": "C",
+              "text": "contains a useful tool for users"
+            },
+            {
+              "key": "D",
+              "text": "convenient format"
+            },
+            {
+              "key": "E",
+              "text": "up-to-date information"
+            },
+            {
+              "key": "F",
+              "text": "difficult to navigate"
+            },
+            {
+              "key": "G",
+              "text": "some information is missing"
+            },
+            {
+              "key": "H",
+              "text": "useful historical information"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 25,
+          "text": "Central Intelligence Agency",
+          "question_type": "matching",
+          "correct_answer": "E",
+          "options": [
+            {
+              "key": "A",
+              "text": "information is not freely accessible"
+            },
+            {
+              "key": "B",
+              "text": "too detailed for their purposes"
+            },
+            {
+              "key": "C",
+              "text": "contains a useful tool for users"
+            },
+            {
+              "key": "D",
+              "text": "convenient format"
+            },
+            {
+              "key": "E",
+              "text": "up-to-date information"
+            },
+            {
+              "key": "F",
+              "text": "difficult to navigate"
+            },
+            {
+              "key": "G",
+              "text": "some information is missing"
+            },
+            {
+              "key": "H",
+              "text": "useful historical information"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 26,
+          "text": "World Bank",
+          "question_type": "matching",
+          "correct_answer": "H",
+          "options": [
+            {
+              "key": "A",
+              "text": "information is not freely accessible"
+            },
+            {
+              "key": "B",
+              "text": "too detailed for their purposes"
+            },
+            {
+              "key": "C",
+              "text": "contains a useful tool for users"
+            },
+            {
+              "key": "D",
+              "text": "convenient format"
+            },
+            {
+              "key": "E",
+              "text": "up-to-date information"
+            },
+            {
+              "key": "F",
+              "text": "difficult to navigate"
+            },
+            {
+              "key": "G",
+              "text": "some information is missing"
+            },
+            {
+              "key": "H",
+              "text": "useful historical information"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 27,
+          "text": "Choose TWO letters, A–E.\nWhich TWO decisions do the students reach about the subject matter of their assignment?",
+          "question_type": "mcq",
+          "correct_answer": "B/D",
+          "options": [
+            {
+              "key": "A",
+              "text": "They will keep the assessment criteria in mind."
+            },
+            {
+              "key": "B",
+              "text": "They will limit the scale of their investigation."
+            },
+            {
+              "key": "C",
+              "text": "They will select countries from all over the world."
+            },
+            {
+              "key": "D",
+              "text": "They will collect data about two groups of countries."
+            },
+            {
+              "key": "E",
+              "text": "They will find figures for wind and nuclear power."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 28,
+          "text": "Select the second answer.",
+          "question_type": "mcq",
+          "correct_answer": "B/D",
+          "options": [
+            {
+              "key": "A",
+              "text": "They will keep the assessment criteria in mind."
+            },
+            {
+              "key": "B",
+              "text": "They will limit the scale of their investigation."
+            },
+            {
+              "key": "C",
+              "text": "They will select countries from all over the world."
+            },
+            {
+              "key": "D",
+              "text": "They will collect data about two groups of countries."
+            },
+            {
+              "key": "E",
+              "text": "They will find figures for wind and nuclear power."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 29,
+          "text": "Choose TWO letters, A–E.\nWhich TWO tasks will Charley be responsible for?",
+          "question_type": "mcq",
+          "correct_answer": "B/E",
+          "options": [
+            {
+              "key": "A",
+              "text": "reviewing the final draft"
+            },
+            {
+              "key": "B",
+              "text": "collecting basic figures"
+            },
+            {
+              "key": "C",
+              "text": "producing the graphics"
+            },
+            {
+              "key": "D",
+              "text": "processing the raw data"
+            },
+            {
+              "key": "E",
+              "text": "drafting the written sections"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 30,
+          "text": "Select the second answer.",
+          "question_type": "mcq",
+          "correct_answer": "B/E",
+          "options": [
+            {
+              "key": "A",
+              "text": "reviewing the final draft"
+            },
+            {
+              "key": "B",
+              "text": "collecting basic figures"
+            },
+            {
+              "key": "C",
+              "text": "producing the graphics"
+            },
+            {
+              "key": "D",
+              "text": "processing the raw data"
+            },
+            {
+              "key": "E",
+              "text": "drafting the written sections"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 31,
+          "text": "[Public Monument Assignment] Complete the notes. Write ONE WORD ONLY for each answer.\nComment on the ___ of the monument",
+          "question_type": "gap_fill",
+          "correct_answer": "success",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 32,
+          "text": "___ significance",
+          "question_type": "gap_fill",
+          "correct_answer": "social",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 33,
+          "text": "Illustrate assignment with: ___",
+          "question_type": "gap_fill",
+          "correct_answer": "plans",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 34,
+          "text": "The ___ of any particular style on the design",
+          "question_type": "gap_fill",
+          "correct_answer": "influence",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 35,
+          "text": "The ___ used in construction",
+          "question_type": "gap_fill",
+          "correct_answer": "materials",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 36,
+          "text": "Specialist ___ required",
+          "question_type": "gap_fill",
+          "correct_answer": "skills",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 37,
+          "text": "the ___ for building the monument",
+          "question_type": "gap_fill",
+          "correct_answer": "reason/reasons",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 38,
+          "text": "the monument's ___ effect on members of the public",
+          "question_type": "gap_fill",
+          "correct_answer": "emotional",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 39,
+          "text": "how well the monument suits its ___",
+          "question_type": "gap_fill",
+          "correct_answer": "environment",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 40,
+          "text": "Credit given for good ___",
+          "question_type": "gap_fill",
+          "correct_answer": "analysis",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        }
+      ]
+    },
+    {
+      "title": "Reading",
+      "section_type": "reading",
+      "order": 2,
+      "duration_minutes": 60,
+      "notes": {
+        "8": "<p><strong>Appearance</strong></p>\n<ul><li>approximately [[8]] in length</li>\n<li>feathers with fringes to enable quiet flight</li></ul>\n<p><strong>Nesting</strong></p>\n<ul><li>nests in trees, plants or spaces in roots and [[9]]</li>\n<li>after about 35 days, baby moreporks are capable of leaving the nest</li></ul>\n<p><strong>Hunting</strong></p>\n<ul><li>transports its prey using its [[10]]</li>\n<li>can be chased away by other birds during the [[11]]</li>\n<li>attacked [[12]] that had been introduced to Motuora island</li></ul>\n<p><strong>Threats</strong></p>\n<ul><li>may be exposed to [[13]] in their prey</li></ul>"
+      },
+      "content": "<h2>A survivor&#x27;s story</h2><p><em>One native bird in New Zealand that has managed to survive the introduction of non-native species</em></p><p>As an island country with a fauna dominated by birds, New Zealand was once home to an owl species which is now extinct, the &#x27;laughing owl&#x27;, named for its distinctive cry. This bird was widespread throughout the islands when European settlers arrived in the middle of the 19th century and it remained in good numbers for some years thereafter. Where other native birds suffered from predation by the Polynesian rat, the laughing owl turned the tables and adapted its diet to include the rodent. It was also capable of catching and killing the other New Zealand owl, the morepork, and even larger birds, such as the weka. However, the laughing owl was wiped out around the beginning of the 20th century. Its demise was caused by specimen collectors, habitat changes, and non-native predators including cats and stoats. Surprisingly, it is the smaller owl, the morepork, that has managed to survive until this day.</p><p>Speckled dark brown, with yellow eyes and long tails, they are around 29 centimeters long from head to tail and 175 grams in weight. Moreporks have fringes on the edge of their feathers, so they can fly almost silently and not alert potential prey. They have acute hearing and their large eyes are very sensitive to light.</p><p>Moreporks nest in tree hollows, in clumps of plants, or in cavities among rocks and roots. In the wild, moreporks usually start nesting in October, although zoo specimens have been recorded nesting in midwinter, possibly stimulated by an ample food supply. The female lays up to three white eggs, which she incubates for 20 to 30 days. During this time, she rarely hunts, and the male brings food to her. Once the chicks hatch, she stays mainly on the nest until the young owls are fully feathered. When hatched, chicks are covered in light grey down, and have their eyes closed. The eyes do not open until the eighth day after hatching. They can fly at around 35 days.</p><p>By day, moreporks sleep in roosts. By night, they hunt a variety of animals -- mainly large invertebrates including scarab and huhu beetles, moths, caterpillars and spiders. They also take small birds and mice. They can find suitable food in pine forests as well as native forest. A morepork uses its sharp talons to catch or stun its prey, which it then carries away in its bill. Moreporks are clever hunters, and birds such as robins, grey warblers and fantails can end up as their prey. In the day, these small birds sometimes mob drowsy moreporks and chase them away from their roosts. They force the sleepy predators to search for a more peaceful spot.</p><p>Moreporks have proved to be ungracious hosts. Scientists trying to establish a population of plovers on Motuora island in New Zealand&#x27;s Hauraki Gulf were mystified as to why only two birds survived out of 75 placed there. The culprits turned out to be five pairs of moreporks that ate or chased away the new arrivals.</p><p>Although moreporks are still considered to be relatively common, it is likely that numbers are in gradual decline due to predation and loss of habitat. As the female is a hole-nester, she is vulnerable to predators such as stoats and possums during the breeding season, and eggs and chicks will also be at risk from rats. The use of pesticides is another possible threat to the owls though not a direct one. As moreporks are at the top of the food chain, they could be affected by an accumulative poison by consuming prey that has ingested poison.</p><p>The New Zealand Department of Conservation is taking steps to ensure the preservation of New Zealand&#x27;s only native owl. The department is involved in measuring the population of moreporks and has put transmitters on a number of birds to determine survival and mortality. As well as being New Zealand&#x27;s only native owl, the morepork has symbolic and spiritual importance, so in monitoring the birds it is hoped that the morepork will continue to survive and thrive.</p><p>At dusk, the melancholy sound of the morepork can be heard in forests and parks as it calls to other moreporks and claims territory. Its Maori name (ruru) echoes its two-part cry. In the tradition of the Maori people of New Zealand, the morepork, or ruru, was often seen as a careful guardian. A number of sayings referred to the bird&#x27;s alertness. As a bird of the night, it was associated with the spirit world. Moreporks were believed to act as messengers to the gods in the heavens, flying along spiritual paths in the sky. They were the mediums used to communicate with the gods. The occasional high, piercing call of the morepork signified bad news, but the lower-pitched and more common &#x27;ruru&#x27; call heralded good news.</p><h2>Ideal Homes</h2><p><em>New ideas and some old ones</em></p><p><strong>A</strong>&nbsp;&nbsp;The traditional kampung houses of Malaysia do not need air-conditioning. Built on stilts and with steep roofs, they have year-round ventilation. The raised structure ensures a cooling breeze comes up through the floorboards, while the high roof acts as a chimney to release hot air. The airtight, concrete boxes of modern city construction, in contrast, are heat traps, says Muhammad Peter Davis of University Putra Malaysia. He has calculated that typical modern Malaysian houses are 5°C hotter than the air outside. The builders of kampung houses &quot;had no knowledge of modern science or engineering but they came up with the perfect design,&quot; says Davis.</p><p><strong>B</strong>&nbsp;&nbsp;This story of ancient architectural sophistication and modern insanity is repeated around the world. In the name of modernism, people have thrown away architecture designed to cope with the environment in which they live, and adopted house designs originating from cold, northern environments, where the idea is to keep heat in.</p><p><strong>C</strong>&nbsp;&nbsp;Once, the aim of architectural modernists was to build structures that kept nature out and to replace it with air-conditioning. Now they are learning that they cannot do that effectively. Slowly, they are seeing the benefit of working with nature, rather than against it. In California, they probably use more power for air-conditioning than anywhere else on Earth. According to Arthur Rosenfeld from the University of California, what California needs is white paint. If Los Angeles painted its roofs white, planted trees to shade buildings, and chose lighter-colored paving, it could reduce city temperatures by 3°C and cut the annual air-conditioning bill by US$170 million a year.</p><p><strong>D</strong>&nbsp;&nbsp;Modern buildings are greedy in their use of energy. Much is made of the contribution of transportation to global warming, through its emissions of greenhouse gases. But, globally, transportation is responsible for just 22 per cent of carbon dioxide emissions. The building sector is responsible for 31 per cent, mostly the result of heating and air-conditioning systems. In developing countries, where demand for electricity for buildings is rising by 5 per cent a year, the biggest demand is for air-conditioning in modern buildings which are often designed to cope with every different climatic condition.</p><p><strong>E</strong>&nbsp;&nbsp;Before air-conditioning, much of the Arab world kept cool through thoughtful building design. Many buildings were built according to the principles of the wind tower, a tall structure with vertical vents at the top that open in all directions to catch any passing breeze. Typically, these wind-tower buildings were made of local materials such as stone, mud brick, wood and palm-tree fronds. The buildings were inward-looking, which served the dual function of focusing attention on the courtyard, where family members spend time together, and protecting living areas from the rays of the sun.</p><p><strong>F</strong>&nbsp;&nbsp;Throughout the Middle East today, wind towers are often little more than museum pieces. But there are exceptions. Jordan has won awards for the architecture of a village on the shores of the Red Sea, which is designed to conserve energy. Made of rough, local stone in a traditional style, it combines the ventilation system of the wind towers for summer coolness with up-to-date heating and floor insulation to protect against the desert cold in winter.</p><p><strong>G</strong>&nbsp;&nbsp;Traditional building materials, like traditional building designs, are being rediscovered by those looking for low-energy solutions to the current construction needs. Clay is one such material. As the Dutch housing contractor R van der Ley has argued in promoting a series of clay housing projects in developing countries, clay has many benefits over its industrialized version, brick. Clay blocks cost only half as much as ordinary bricks. Clay also generates work because people can find it, mould it, bake it and work it themselves. Two hundred clay bricks can be made with the fuel oil that makes just one ordinary brick. Moreover, clay is an excellent insulator against both cold and heat outside, and can easily be recycled.</p><p><strong>H</strong>&nbsp;&nbsp;But although traditional methods and materials can be revived in appropriate settings, new green, low-energy technologies are needed, especially in urban environments. The thermal insulation of homes in cold countries is an example. In 1983, Sweden adopted a national standard, requiring the country’s homes to lose no more than 60 kilowatt-hours per square metre over the year. To meet that standard, windows were double-glazed, and walls and roofs insulated. Every home became a fortress against the cold air outside. Unfortunately, the rest of Europe has not followed the lead.</p><p><strong>I</strong>&nbsp;&nbsp;In the United States, Amory Lovins has promoted a range of low-energy technologies: &#x27;super-windows&#x27;, for example, which let in visible light but can be ‘tuned’ to either allow in, or reflect away, infrared solar radiation - the stuff that heats. Buildings with large expanses of window (and big energy bills) can be designed to achieve optimum temperatures.</p><p><strong>J</strong>&nbsp;&nbsp;As well as more efficient use of energy, the world also needs new sources of renewable power. Solar energy is being tried out in the developing world, in villages often far from electricity grids. The world&#x27;s biggest solar power installation got underway in the Philippines, in 2001, where a project commenced to install solar panels for 400,000 people in 150 villages. Such projects are demonstrating that countries, whether developing or developed, no longer need huge national grids to supply electricity. Every home can do its own thing with the help of a solar panel and a storage battery.</p><p><strong>K</strong>&nbsp;&nbsp;Houses, of course, are more than machines for living in. They are social and psychological spaces, too. Future houses may not look exactly like kampungs or wind towers or any other traditional models. But to work for us and for our environment, they will have to suit us as well as these traditional forms did.</p><h2>Mapping the Mind</h2><p><em>Dr Simon Hanson reviews Rita Carter&#x27;s book Mapping the Mind</em></p><p>The often used phrase ‘I’ll believe it when I see it’ betrays a very intimate fact of human nature. We are visual creatures and we rely on sight to serve as a judge of what is real and what is not. When discussing the intricacies of the human mind, for most of society’s existence things have not been visible; we have for the most part relied on intangible concepts, metaphors, and words to explore our inner psyche. I have no idea what my ego looks like. I must have one because it can be hurt or appeased by how others treat me. But how do I know it really exists? Recent progress in brain research and neuroimaging are changing all of this. With our modern technology of functional imaging, we can now look at the brain as it is working, and attribute activation in certain areas of the brain to behaviours, thoughts, and feelings. In essence, our new tools are prompting new thoughts on who we are and how we are organized. Rita Carter’s book, Mapping the Mind, explores these issues and exploits science’s ability to look into our heads as a tool to examine who we are.</p><p>In its most basic form, Carter’s book serves as a very accessible introduction to the subject of Neuroanatomy, a subject most of us would not appreciate fully without investing in a semester of medical school. Mapping the Mind uses beautifully rendered three-dimensional computer images of the brain to explain anatomical structures and pathways. The presentation style acknowledges our natural bias towards perceiving and learning information visually. Presenting the concept of a brain area devoted to maintaining attention by calling it the ‘anterior cingulate cortex’ would probably put most readers to sleep while their brains struggled to use that area to focus on what the name meant. Showing the reader a three-dimensionally-oriented area that easily translates to a place we can point to on our skulls grounds the anatomical vocabulary in something we can all understand – our own heads.</p><p>In spite of the title, however, the book is not an exact map or a reference guide. Its chapters cover concepts such as perception, emotions, memory, and higher consciousness, and are best read rather than referenced. The book, beautifully accented with brain-oriented artwork of both pure esthetic and illustrative value, walks a pleasing line between college textbook and coffee table art book, describing the subtle nuances of vision, language, thought, and feeling with science and art.</p><p>While the art requires no explanations, Carter uses her background as a journalist to keep the reader engaged in the science. Factual support in the form of documented cases is liberally employed to show the abstract concepts in recognizable behaviors and consequences we can all relate to. For example, in describing brain circuitry involved in controlling anger, Carter uses familiar situations, like suppressing anger when we feel we have been insulted, to illustrate the neuroscience involved. She follows with a discussion of children’s emotional maturity, pointing out that in children the areas involved in inhibition of anger are not as well developed as in adults, providing an explanation for the tantrums of a six-year-old. Carter presents the science in an engaging yet factual manner, allowing people to draw their own conclusions and connect the dots between scientific discovery and what it means in our daily lives.</p><p>By presenting neuroscience in this manner, Mapping the Mind seems to aim itself at an audience that is often forgotten: the general reader who wants to know more about a specific area of scientific study. From a scientific perspective, danger often lurks when writing for a general audience as scientific credibility can be sacrificed in order to keep readers engaged. Carter circumvents this problem by including the participation of research scientists in the writing. The book is littered with short directed essays written by specialists in specific areas of brain research.</p><p>One of my favorite features of the book is the optical illusions. As a teacher, I am always searching for ways to make information relevant to the reader. Mapping the Mind does this by peppering appropriate chapters with optical illusions that illustrate how the brain processes information. These delicious enigmas do not stand alone as supplementary information or unrelated facts but are accompanied by textual explanations and insights into what causes the perceptual incongruities. I found many of these explanations so good at conveying basic brain principles that I borrowed some of them for use in lectures.</p><p>From our unique place in history we can, at present, use our overly developed neo-cortex in combination with the tools of science to examine our own minds at work. Our journey is to try and figure out who we are. Rather than providing us with an academic textbook, Mapping the Mind serves as a sort of kiosk map saying ‘you are here’ with a big red dot. Mapping the Mind shows us where we are by giving us a snapshot of how we work. There are many books out there that explain the mind. The unique perspective of this book is that it uses the brain itself to guide the journey.</p>",
+      "questions": [
+        {
+          "order": 1,
+          "text": "[A survivor's story] Do the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\nEarly European settlers made detailed studies of the morepork.",
+          "question_type": "mcq",
+          "correct_answer": "NOT GIVEN",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 2,
+          "text": "The Polynesian rat had a negative effect on the number of laughing owls.",
+          "question_type": "mcq",
+          "correct_answer": "FALSE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 3,
+          "text": "The laughing owl was larger than the morepork.",
+          "question_type": "mcq",
+          "correct_answer": "TRUE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 4,
+          "text": "Rats pose a risk to young moreporks.",
+          "question_type": "mcq",
+          "correct_answer": "TRUE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 5,
+          "text": "The New Zealand Department of Conservation is hoping to limit the population of moreporks.",
+          "question_type": "mcq",
+          "correct_answer": "FALSE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 6,
+          "text": "Other bird species are frightened away when they hear the morepork's cry.",
+          "question_type": "mcq",
+          "correct_answer": "NOT GIVEN",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 7,
+          "text": "In Maori tradition, the low call of the morepork had negative associations.",
+          "question_type": "mcq",
+          "correct_answer": "FALSE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 8,
+          "text": "[The Morepork] Complete the notes. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.\napproximately ___ in length",
+          "question_type": "gap_fill",
+          "correct_answer": "29 centimeters/29 centimetres/29 cm/29cm/29",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 9,
+          "text": "nests in trees, plants or spaces in roots and ___",
+          "question_type": "gap_fill",
+          "correct_answer": "rocks",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 10,
+          "text": "transports its prey using its ___",
+          "question_type": "gap_fill",
+          "correct_answer": "bill",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 11,
+          "text": "can be chased away by other birds during the ___",
+          "question_type": "gap_fill",
+          "correct_answer": "day",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 12,
+          "text": "attacked ___ that had been introduced to Motuora island",
+          "question_type": "gap_fill",
+          "correct_answer": "plovers",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 13,
+          "text": "may be exposed to ___ in their prey",
+          "question_type": "gap_fill",
+          "correct_answer": "poison",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 14,
+          "text": "[Ideal Homes] Which paragraph contains the following information? Write the correct letter, A–K.\nreasons why a particular construction material is advantageous",
+          "question_type": "matching",
+          "correct_answer": "G",
+          "options": [
+            {
+              "key": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "key": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "key": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "key": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "key": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "key": "F",
+              "text": "Paragraph F"
+            },
+            {
+              "key": "G",
+              "text": "Paragraph G"
+            },
+            {
+              "key": "H",
+              "text": "Paragraph H"
+            },
+            {
+              "key": "I",
+              "text": "Paragraph I"
+            },
+            {
+              "key": "J",
+              "text": "Paragraph J"
+            },
+            {
+              "key": "K",
+              "text": "Paragraph K"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 15,
+          "text": "an example of a construction design which benefits domestic interaction",
+          "question_type": "matching",
+          "correct_answer": "E",
+          "options": [
+            {
+              "key": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "key": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "key": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "key": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "key": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "key": "F",
+              "text": "Paragraph F"
+            },
+            {
+              "key": "G",
+              "text": "Paragraph G"
+            },
+            {
+              "key": "H",
+              "text": "Paragraph H"
+            },
+            {
+              "key": "I",
+              "text": "Paragraph I"
+            },
+            {
+              "key": "J",
+              "text": "Paragraph J"
+            },
+            {
+              "key": "K",
+              "text": "Paragraph K"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 16,
+          "text": "a description of a house that is ventilated from below",
+          "question_type": "matching",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "key": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "key": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "key": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "key": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "key": "F",
+              "text": "Paragraph F"
+            },
+            {
+              "key": "G",
+              "text": "Paragraph G"
+            },
+            {
+              "key": "H",
+              "text": "Paragraph H"
+            },
+            {
+              "key": "I",
+              "text": "Paragraph I"
+            },
+            {
+              "key": "J",
+              "text": "Paragraph J"
+            },
+            {
+              "key": "K",
+              "text": "Paragraph K"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 17,
+          "text": "an example of self-sufficient energy supply",
+          "question_type": "matching",
+          "correct_answer": "J",
+          "options": [
+            {
+              "key": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "key": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "key": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "key": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "key": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "key": "F",
+              "text": "Paragraph F"
+            },
+            {
+              "key": "G",
+              "text": "Paragraph G"
+            },
+            {
+              "key": "H",
+              "text": "Paragraph H"
+            },
+            {
+              "key": "I",
+              "text": "Paragraph I"
+            },
+            {
+              "key": "J",
+              "text": "Paragraph J"
+            },
+            {
+              "key": "K",
+              "text": "Paragraph K"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 18,
+          "text": "suggested methods of reducing temperatures in a city",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "key": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "key": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "key": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "key": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "key": "F",
+              "text": "Paragraph F"
+            },
+            {
+              "key": "G",
+              "text": "Paragraph G"
+            },
+            {
+              "key": "H",
+              "text": "Paragraph H"
+            },
+            {
+              "key": "I",
+              "text": "Paragraph I"
+            },
+            {
+              "key": "J",
+              "text": "Paragraph J"
+            },
+            {
+              "key": "K",
+              "text": "Paragraph K"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 19,
+          "text": "Match each person with the correct idea, A–G.\nMuhammad Peter Davis",
+          "question_type": "matching",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "The choice of a certain construction material can have a socio-economic impact."
+            },
+            {
+              "key": "B",
+              "text": "Throughout the world, people are rejecting traditional housing design in order to appear modern."
+            },
+            {
+              "key": "C",
+              "text": "Houses should not only meet people's physical needs but also their social and psychological needs."
+            },
+            {
+              "key": "D",
+              "text": "Traditional knowledge can be superior to modern knowledge."
+            },
+            {
+              "key": "E",
+              "text": "There is an innovation that can save costs on both air-conditioning and heating."
+            },
+            {
+              "key": "F",
+              "text": "Solar energy can meet the energy needs of people living in villages in developing countries."
+            },
+            {
+              "key": "G",
+              "text": "There is a very simple solution that can save on the cost of air-conditioning."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 20,
+          "text": "Arthur Rosenfeld",
+          "question_type": "matching",
+          "correct_answer": "G",
+          "options": [
+            {
+              "key": "A",
+              "text": "The choice of a certain construction material can have a socio-economic impact."
+            },
+            {
+              "key": "B",
+              "text": "Throughout the world, people are rejecting traditional housing design in order to appear modern."
+            },
+            {
+              "key": "C",
+              "text": "Houses should not only meet people's physical needs but also their social and psychological needs."
+            },
+            {
+              "key": "D",
+              "text": "Traditional knowledge can be superior to modern knowledge."
+            },
+            {
+              "key": "E",
+              "text": "There is an innovation that can save costs on both air-conditioning and heating."
+            },
+            {
+              "key": "F",
+              "text": "Solar energy can meet the energy needs of people living in villages in developing countries."
+            },
+            {
+              "key": "G",
+              "text": "There is a very simple solution that can save on the cost of air-conditioning."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 21,
+          "text": "R van der Ley",
+          "question_type": "matching",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "The choice of a certain construction material can have a socio-economic impact."
+            },
+            {
+              "key": "B",
+              "text": "Throughout the world, people are rejecting traditional housing design in order to appear modern."
+            },
+            {
+              "key": "C",
+              "text": "Houses should not only meet people's physical needs but also their social and psychological needs."
+            },
+            {
+              "key": "D",
+              "text": "Traditional knowledge can be superior to modern knowledge."
+            },
+            {
+              "key": "E",
+              "text": "There is an innovation that can save costs on both air-conditioning and heating."
+            },
+            {
+              "key": "F",
+              "text": "Solar energy can meet the energy needs of people living in villages in developing countries."
+            },
+            {
+              "key": "G",
+              "text": "There is a very simple solution that can save on the cost of air-conditioning."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 22,
+          "text": "Amory Lovins",
+          "question_type": "matching",
+          "correct_answer": "E",
+          "options": [
+            {
+              "key": "A",
+              "text": "The choice of a certain construction material can have a socio-economic impact."
+            },
+            {
+              "key": "B",
+              "text": "Throughout the world, people are rejecting traditional housing design in order to appear modern."
+            },
+            {
+              "key": "C",
+              "text": "Houses should not only meet people's physical needs but also their social and psychological needs."
+            },
+            {
+              "key": "D",
+              "text": "Traditional knowledge can be superior to modern knowledge."
+            },
+            {
+              "key": "E",
+              "text": "There is an innovation that can save costs on both air-conditioning and heating."
+            },
+            {
+              "key": "F",
+              "text": "Solar energy can meet the energy needs of people living in villages in developing countries."
+            },
+            {
+              "key": "G",
+              "text": "There is a very simple solution that can save on the cost of air-conditioning."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 23,
+          "text": "Do the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\nThe air temperature in modern Malaysian houses is lower than the air temperature outside.",
+          "question_type": "mcq",
+          "correct_answer": "FALSE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 24,
+          "text": "The construction industry is more to blame than transport for global warming.",
+          "question_type": "mcq",
+          "correct_answer": "TRUE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 25,
+          "text": "The use of wind towers for cooling is widespread in the Middle East today.",
+          "question_type": "mcq",
+          "correct_answer": "FALSE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 26,
+          "text": "The 'super-windows' promoted by Amory Lovins can be installed at low cost.",
+          "question_type": "mcq",
+          "correct_answer": "NOT GIVEN",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 27,
+          "text": "[Mapping the Mind] Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\nOur sense of what is real is independent of what we can see.",
+          "question_type": "mcq",
+          "correct_answer": "NO",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 28,
+          "text": "The ego must exist because its reaction can be felt.",
+          "question_type": "mcq",
+          "correct_answer": "YES",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 29,
+          "text": "The illustrations in Mapping the Mind are in vibrant colours.",
+          "question_type": "mcq",
+          "correct_answer": "NOT GIVEN",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 30,
+          "text": "People prefer to learn facts that are presented visually.",
+          "question_type": "mcq",
+          "correct_answer": "YES",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 31,
+          "text": "Mapping the Mind is primarily a decorative book.",
+          "question_type": "mcq",
+          "correct_answer": "NO",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 32,
+          "text": "Mapping the Mind leaves the readers to interpret the facts it presents.",
+          "question_type": "mcq",
+          "correct_answer": "YES",
+          "options": [
+            {
+              "key": "YES",
+              "text": "Yes"
+            },
+            {
+              "key": "NO",
+              "text": "No"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 33,
+          "text": "Choose the correct letter, A, B, C or D.\nAccording to the writer, Carter's background in journalism means that",
+          "question_type": "mcq",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "she has easy access to relevant sources."
+            },
+            {
+              "key": "B",
+              "text": "she cannot explain complex medical ideas."
+            },
+            {
+              "key": "C",
+              "text": "her writing style maintains the reader's interest."
+            },
+            {
+              "key": "D",
+              "text": "her presentation of information is more suited to newspapers."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 34,
+          "text": "When discussing how the brain works in controlling anger, Carter",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "gives guidance to parents of young children."
+            },
+            {
+              "key": "B",
+              "text": "uses examples readers can relate to."
+            },
+            {
+              "key": "C",
+              "text": "admires the control shown by adults."
+            },
+            {
+              "key": "D",
+              "text": "criticises the behaviour of children."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 35,
+          "text": "The writer feels that the way neuroscience is presented in Mapping the Mind",
+          "question_type": "mcq",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "will not give readers any new information."
+            },
+            {
+              "key": "B",
+              "text": "could make readers doubt scientific claims."
+            },
+            {
+              "key": "C",
+              "text": "will encourage more people to study neuroscience."
+            },
+            {
+              "key": "D",
+              "text": "will appeal to readers with no knowledge of the topic."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 36,
+          "text": "The writer especially likes the optical illusions in Mapping the Mind because they",
+          "question_type": "mcq",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "help people relate to the topic."
+            },
+            {
+              "key": "B",
+              "text": "are a long-standing scientific mystery."
+            },
+            {
+              "key": "C",
+              "text": "can teach us about the function of the eye."
+            },
+            {
+              "key": "D",
+              "text": "have never appeared in books about the brain before."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 37,
+          "text": "The writer says that Mapping the Mind operates as a 'kiosk map' because",
+          "question_type": "mcq",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "it reveals our current position in terms of our knowledge of the brain."
+            },
+            {
+              "key": "B",
+              "text": "the reader can become lost in other textbooks about the brain."
+            },
+            {
+              "key": "C",
+              "text": "it describes specific areas of the brain such as the neo-cortex."
+            },
+            {
+              "key": "D",
+              "text": "its illustrations are particularly clear and accurate."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 38,
+          "text": "Complete each sentence with the correct ending, A–G.\nA book that uses terms such as 'anterior cingulate cortex'",
+          "question_type": "matching",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "makes a background in science essential for comprehension"
+            },
+            {
+              "key": "B",
+              "text": "adds academic integrity to a popular approach"
+            },
+            {
+              "key": "C",
+              "text": "is not helpful for checking particular data about the brain"
+            },
+            {
+              "key": "D",
+              "text": "bores and confuses people"
+            },
+            {
+              "key": "E",
+              "text": "generates more interest in the field of study and promotes research"
+            },
+            {
+              "key": "F",
+              "text": "solves the difficulty of people's negative reactions to technical language"
+            },
+            {
+              "key": "G",
+              "text": "has no clear purpose"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 39,
+          "text": "The use of three-dimensional illustrations in the book",
+          "question_type": "matching",
+          "correct_answer": "F",
+          "options": [
+            {
+              "key": "A",
+              "text": "makes a background in science essential for comprehension"
+            },
+            {
+              "key": "B",
+              "text": "adds academic integrity to a popular approach"
+            },
+            {
+              "key": "C",
+              "text": "is not helpful for checking particular data about the brain"
+            },
+            {
+              "key": "D",
+              "text": "bores and confuses people"
+            },
+            {
+              "key": "E",
+              "text": "generates more interest in the field of study and promotes research"
+            },
+            {
+              "key": "F",
+              "text": "solves the difficulty of people's negative reactions to technical language"
+            },
+            {
+              "key": "G",
+              "text": "has no clear purpose"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 40,
+          "text": "The inclusion of essays by research scientists in Mapping the Mind",
+          "question_type": "matching",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "makes a background in science essential for comprehension"
+            },
+            {
+              "key": "B",
+              "text": "adds academic integrity to a popular approach"
+            },
+            {
+              "key": "C",
+              "text": "is not helpful for checking particular data about the brain"
+            },
+            {
+              "key": "D",
+              "text": "bores and confuses people"
+            },
+            {
+              "key": "E",
+              "text": "generates more interest in the field of study and promotes research"
+            },
+            {
+              "key": "F",
+              "text": "solves the difficulty of people's negative reactions to technical language"
+            },
+            {
+              "key": "G",
+              "text": "has no clear purpose"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        }
+      ]
+    },
+    {
+      "title": "Writing",
+      "section_type": "writing",
+      "order": 3,
+      "duration_minutes": 60,
+      "image": "images/mock_test_22_task1.jpg",
+      "content": "",
+      "questions": [
+        {
+          "order": 1,
+          "text": "The graph below gives information about U.S. government spending on research between 1980 and 2008. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "question_type": "writing_task",
+          "correct_answer": "",
+          "options": [],
+          "explanation": "",
+          "word_limit": 150,
+          "model_answer": ""
+        },
+        {
+          "order": 2,
+          "text": "In the future all cars, buses and trucks will be driverless. The only people travelling inside these vehicles will be passengers. Do you think the advantages of driverless vehicles outweigh the disadvantages?",
+          "question_type": "writing_task",
+          "correct_answer": "",
+          "options": [],
+          "explanation": "",
+          "word_limit": 250,
+          "model_answer": ""
+        }
+      ]
+    }
+  ]
+}
