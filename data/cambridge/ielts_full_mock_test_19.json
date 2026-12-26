@@ -1,0 +1,2160 @@
+{
+  "title": "IELTS Full Mock Test 19",
+  "description": "To‘liq IELTS Academic mock test: Listening, Reading va Writing.",
+  "exam_type": "mock",
+  "price": 0,
+  "duration_minutes": 170,
+  "is_active": true,
+  "sections": [
+    {
+      "title": "Listening",
+      "section_type": "listening",
+      "order": 1,
+      "duration_minutes": 40,
+      "audio_file": "../../TESTLAR/15/listening19.mp3",
+      "notes": {
+        "1": "<p>Available date: 1st June</p>\n<p><strong>The Oxford Suite has:</strong></p>\n<ul><li>a dining room with a good view of the [[1]]</li>\n<li>a private garden for [[2]] and for the wedding ceremony</li>\n<li>an area suitable for dancing</li></ul>\n<p><strong>The wedding package includes:</strong></p>\n<ul><li>use of the Oxford Suite</li>\n<li>a three-course meal\n<ul><li>room arranged with [[3]] tables</li>\n<li>table [[4]] included</li>\n<li>white tablecloths and chairs</li>\n<li>personalised printed [[5]]</li></ul></li>\n<li>a late-evening buffet with a choice of [[6]] and hot drinks</li></ul>\n<ul><li>Music: hotel will organise a band (not included in price)</li>\n<li>Total cost of package: £[[7]]</li>\n<li>Can also recommend a [[8]] supplier (new company)</li>\n<li>Wedding coordinator: Sarah [[9]]</li>\n<li>Date arranged for visit: [[10]] at 11.30 a.m.</li></ul>",
+        "31": "<p><strong>1940s</strong></p>\n<ul><li>One person in eight owned a car</li>\n<li>[[31]] transport was used for 60% of journeys</li>\n<li>Buses: problems – crowded and [[32]]; advantage – affordable</li>\n<li>Cars were associated with [[33]]</li>\n<li>Problems of car ownership: cost; many spare parts were imported; restrictions on fuel; high [[34]] on cars</li>\n<li>Result of pressure from motorists – new [[35]] in Australia in 1949</li></ul>\n<p><strong>1960s</strong></p>\n<ul><li>Cars were cheaper and more reliable</li>\n<li>More people lived in the suburbs</li>\n<li>Main streets were congested and [[36]] (and usually straight)</li>\n<li>New streets were built with curves to make drivers slow down</li></ul>\n<p><strong>1970s</strong></p>\n<ul><li>Roads had more [[37]]</li>\n<li>More commuters</li>\n<li>Car use affected the [[38]] between people</li>\n<li>New types of [[39]] were designed to attract motorists</li></ul>\n<p><strong>1980s and 1990s</strong></p>\n<ul><li>Less business in town centres because of introduction of [[40]]</li>\n<li>Introduction of drive-in facilities, e.g. restaurants</li></ul>"
+      },
+      "content": "",
+      "questions": [
+        {
+          "order": 1,
+          "text": "[Wedding arrangements – Clarence House Hotel] Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.\na dining room with a good view of the ___",
+          "question_type": "gap_fill",
+          "correct_answer": "city",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 2,
+          "text": "a private garden for ___ and for the wedding ceremony",
+          "question_type": "gap_fill",
+          "correct_answer": "photos/photographs/photo",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 3,
+          "text": "room arranged with ___ tables",
+          "question_type": "gap_fill",
+          "correct_answer": "round",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 4,
+          "text": "table ___ included",
+          "question_type": "gap_fill",
+          "correct_answer": "decorations/decoration",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 5,
+          "text": "personalised printed ___",
+          "question_type": "gap_fill",
+          "correct_answer": "menu/menus",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 6,
+          "text": "a late-evening buffet with a choice of ___ and hot drinks",
+          "question_type": "gap_fill",
+          "correct_answer": "sandwiches",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 7,
+          "text": "Total cost of package: £___",
+          "question_type": "gap_fill",
+          "correct_answer": "5995/5,995/5 995",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 8,
+          "text": "Can also recommend a ___ supplier (new company)",
+          "question_type": "gap_fill",
+          "correct_answer": "cake",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 9,
+          "text": "Wedding coordinator: Sarah ___",
+          "question_type": "gap_fill",
+          "correct_answer": "Izzard",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 10,
+          "text": "Date arranged for visit: ___ at 11.30 a.m.",
+          "question_type": "gap_fill",
+          "correct_answer": "15th October/15 October/October 15/October 15th/15th of October/15.10",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 11,
+          "text": "What information does the tour guide give about each of the following products? Choose SIX answers from the box, A–I.\nhand cream",
+          "question_type": "matching",
+          "correct_answer": "G",
+          "options": [
+            {
+              "key": "A",
+              "text": "pure"
+            },
+            {
+              "key": "B",
+              "text": "expensive"
+            },
+            {
+              "key": "C",
+              "text": "perfumed"
+            },
+            {
+              "key": "D",
+              "text": "best value for money"
+            },
+            {
+              "key": "E",
+              "text": "imported"
+            },
+            {
+              "key": "F",
+              "text": "made in the village"
+            },
+            {
+              "key": "G",
+              "text": "popular overseas"
+            },
+            {
+              "key": "H",
+              "text": "prize-winning"
+            },
+            {
+              "key": "I",
+              "text": "coloured"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 12,
+          "text": "jam",
+          "question_type": "matching",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "pure"
+            },
+            {
+              "key": "B",
+              "text": "expensive"
+            },
+            {
+              "key": "C",
+              "text": "perfumed"
+            },
+            {
+              "key": "D",
+              "text": "best value for money"
+            },
+            {
+              "key": "E",
+              "text": "imported"
+            },
+            {
+              "key": "F",
+              "text": "made in the village"
+            },
+            {
+              "key": "G",
+              "text": "popular overseas"
+            },
+            {
+              "key": "H",
+              "text": "prize-winning"
+            },
+            {
+              "key": "I",
+              "text": "coloured"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 13,
+          "text": "soaps",
+          "question_type": "matching",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "pure"
+            },
+            {
+              "key": "B",
+              "text": "expensive"
+            },
+            {
+              "key": "C",
+              "text": "perfumed"
+            },
+            {
+              "key": "D",
+              "text": "best value for money"
+            },
+            {
+              "key": "E",
+              "text": "imported"
+            },
+            {
+              "key": "F",
+              "text": "made in the village"
+            },
+            {
+              "key": "G",
+              "text": "popular overseas"
+            },
+            {
+              "key": "H",
+              "text": "prize-winning"
+            },
+            {
+              "key": "I",
+              "text": "coloured"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 14,
+          "text": "candles",
+          "question_type": "matching",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "pure"
+            },
+            {
+              "key": "B",
+              "text": "expensive"
+            },
+            {
+              "key": "C",
+              "text": "perfumed"
+            },
+            {
+              "key": "D",
+              "text": "best value for money"
+            },
+            {
+              "key": "E",
+              "text": "imported"
+            },
+            {
+              "key": "F",
+              "text": "made in the village"
+            },
+            {
+              "key": "G",
+              "text": "popular overseas"
+            },
+            {
+              "key": "H",
+              "text": "prize-winning"
+            },
+            {
+              "key": "I",
+              "text": "coloured"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 15,
+          "text": "ice cream",
+          "question_type": "matching",
+          "correct_answer": "H",
+          "options": [
+            {
+              "key": "A",
+              "text": "pure"
+            },
+            {
+              "key": "B",
+              "text": "expensive"
+            },
+            {
+              "key": "C",
+              "text": "perfumed"
+            },
+            {
+              "key": "D",
+              "text": "best value for money"
+            },
+            {
+              "key": "E",
+              "text": "imported"
+            },
+            {
+              "key": "F",
+              "text": "made in the village"
+            },
+            {
+              "key": "G",
+              "text": "popular overseas"
+            },
+            {
+              "key": "H",
+              "text": "prize-winning"
+            },
+            {
+              "key": "I",
+              "text": "coloured"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 16,
+          "text": "shampoo",
+          "question_type": "matching",
+          "correct_answer": "F",
+          "options": [
+            {
+              "key": "A",
+              "text": "pure"
+            },
+            {
+              "key": "B",
+              "text": "expensive"
+            },
+            {
+              "key": "C",
+              "text": "perfumed"
+            },
+            {
+              "key": "D",
+              "text": "best value for money"
+            },
+            {
+              "key": "E",
+              "text": "imported"
+            },
+            {
+              "key": "F",
+              "text": "made in the village"
+            },
+            {
+              "key": "G",
+              "text": "popular overseas"
+            },
+            {
+              "key": "H",
+              "text": "prize-winning"
+            },
+            {
+              "key": "I",
+              "text": "coloured"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 17,
+          "text": "[The market] Label the map. Write the correct letter, A–H.\nWood",
+          "question_type": "matching",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": ""
+            },
+            {
+              "key": "B",
+              "text": ""
+            },
+            {
+              "key": "C",
+              "text": ""
+            },
+            {
+              "key": "D",
+              "text": ""
+            },
+            {
+              "key": "E",
+              "text": ""
+            },
+            {
+              "key": "F",
+              "text": ""
+            },
+            {
+              "key": "G",
+              "text": ""
+            },
+            {
+              "key": "H",
+              "text": ""
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 18,
+          "text": "China",
+          "question_type": "matching",
+          "correct_answer": "H",
+          "options": [
+            {
+              "key": "A",
+              "text": ""
+            },
+            {
+              "key": "B",
+              "text": ""
+            },
+            {
+              "key": "C",
+              "text": ""
+            },
+            {
+              "key": "D",
+              "text": ""
+            },
+            {
+              "key": "E",
+              "text": ""
+            },
+            {
+              "key": "F",
+              "text": ""
+            },
+            {
+              "key": "G",
+              "text": ""
+            },
+            {
+              "key": "H",
+              "text": ""
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 19,
+          "text": "Wool",
+          "question_type": "matching",
+          "correct_answer": "E",
+          "options": [
+            {
+              "key": "A",
+              "text": ""
+            },
+            {
+              "key": "B",
+              "text": ""
+            },
+            {
+              "key": "C",
+              "text": ""
+            },
+            {
+              "key": "D",
+              "text": ""
+            },
+            {
+              "key": "E",
+              "text": ""
+            },
+            {
+              "key": "F",
+              "text": ""
+            },
+            {
+              "key": "G",
+              "text": ""
+            },
+            {
+              "key": "H",
+              "text": ""
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 20,
+          "text": "Drinks",
+          "question_type": "matching",
+          "correct_answer": "G",
+          "options": [
+            {
+              "key": "A",
+              "text": ""
+            },
+            {
+              "key": "B",
+              "text": ""
+            },
+            {
+              "key": "C",
+              "text": ""
+            },
+            {
+              "key": "D",
+              "text": ""
+            },
+            {
+              "key": "E",
+              "text": ""
+            },
+            {
+              "key": "F",
+              "text": ""
+            },
+            {
+              "key": "G",
+              "text": ""
+            },
+            {
+              "key": "H",
+              "text": ""
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 21,
+          "text": "[Group Project] Choose the correct letter, A, B or C.\nJen states that Irene has recently",
+          "question_type": "mcq",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "finished planting the experiment"
+            },
+            {
+              "key": "B",
+              "text": "taken an extended break"
+            },
+            {
+              "key": "C",
+              "text": "spent a lot of time in the laboratory"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 22,
+          "text": "What is Bill's attitude toward Kim?",
+          "question_type": "mcq",
+          "correct_answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "He is grateful for her contribution"
+            },
+            {
+              "key": "B",
+              "text": "He thinks she is stylish"
+            },
+            {
+              "key": "C",
+              "text": "He resents her avoiding lab work"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 23,
+          "text": "Jen believes that their project",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "would be easier for boys good at maths"
+            },
+            {
+              "key": "B",
+              "text": "would fail without Kim and Irene's input"
+            },
+            {
+              "key": "C",
+              "text": "is almost done because Kim has finished the data analysis"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 24,
+          "text": "Bill and Jen are irritated with Linda because",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "she is always late with her work"
+            },
+            {
+              "key": "B",
+              "text": "she fails to keep in touch enough"
+            },
+            {
+              "key": "C",
+              "text": "she thinks the project is an easy grade"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 25,
+          "text": "Jen was asked to join the team because she",
+          "question_type": "mcq",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "is popular with everyone on the team"
+            },
+            {
+              "key": "B",
+              "text": "always reads all of her assignments"
+            },
+            {
+              "key": "C",
+              "text": "enjoys talking to Professor Cooper"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 26,
+          "text": "Which section will each of the following group members write up? Choose FIVE answers from the box, A–G.\nIrene",
+          "question_type": "matching",
+          "correct_answer": "F",
+          "options": [
+            {
+              "key": "A",
+              "text": "Abstract"
+            },
+            {
+              "key": "B",
+              "text": "Acknowledgements"
+            },
+            {
+              "key": "C",
+              "text": "Bibliography"
+            },
+            {
+              "key": "D",
+              "text": "Discussion"
+            },
+            {
+              "key": "E",
+              "text": "Literature review"
+            },
+            {
+              "key": "F",
+              "text": "Methodology"
+            },
+            {
+              "key": "G",
+              "text": "Results"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 27,
+          "text": "Kim",
+          "question_type": "matching",
+          "correct_answer": "G",
+          "options": [
+            {
+              "key": "A",
+              "text": "Abstract"
+            },
+            {
+              "key": "B",
+              "text": "Acknowledgements"
+            },
+            {
+              "key": "C",
+              "text": "Bibliography"
+            },
+            {
+              "key": "D",
+              "text": "Discussion"
+            },
+            {
+              "key": "E",
+              "text": "Literature review"
+            },
+            {
+              "key": "F",
+              "text": "Methodology"
+            },
+            {
+              "key": "G",
+              "text": "Results"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 28,
+          "text": "Jen",
+          "question_type": "matching",
+          "correct_answer": "E",
+          "options": [
+            {
+              "key": "A",
+              "text": "Abstract"
+            },
+            {
+              "key": "B",
+              "text": "Acknowledgements"
+            },
+            {
+              "key": "C",
+              "text": "Bibliography"
+            },
+            {
+              "key": "D",
+              "text": "Discussion"
+            },
+            {
+              "key": "E",
+              "text": "Literature review"
+            },
+            {
+              "key": "F",
+              "text": "Methodology"
+            },
+            {
+              "key": "G",
+              "text": "Results"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 29,
+          "text": "Bill",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Abstract"
+            },
+            {
+              "key": "B",
+              "text": "Acknowledgements"
+            },
+            {
+              "key": "C",
+              "text": "Bibliography"
+            },
+            {
+              "key": "D",
+              "text": "Discussion"
+            },
+            {
+              "key": "E",
+              "text": "Literature review"
+            },
+            {
+              "key": "F",
+              "text": "Methodology"
+            },
+            {
+              "key": "G",
+              "text": "Results"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 30,
+          "text": "Linda",
+          "question_type": "matching",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "Abstract"
+            },
+            {
+              "key": "B",
+              "text": "Acknowledgements"
+            },
+            {
+              "key": "C",
+              "text": "Bibliography"
+            },
+            {
+              "key": "D",
+              "text": "Discussion"
+            },
+            {
+              "key": "E",
+              "text": "Literature review"
+            },
+            {
+              "key": "F",
+              "text": "Methodology"
+            },
+            {
+              "key": "G",
+              "text": "Results"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 31,
+          "text": "[Impact of cars in Australia (1940s–1990s)] Complete the notes. Write NO MORE THAN TWO WORDS for each answer.\n___ transport was used for 60% of journeys",
+          "question_type": "gap_fill",
+          "correct_answer": "public",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 32,
+          "text": "Buses: problems – crowded and ___",
+          "question_type": "gap_fill",
+          "correct_answer": "uncomfortable",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 33,
+          "text": "Cars were associated with ___",
+          "question_type": "gap_fill",
+          "correct_answer": "freedom",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 34,
+          "text": "high ___ on cars",
+          "question_type": "gap_fill",
+          "correct_answer": "taxes/tax",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 35,
+          "text": "Result of pressure from motorists – new ___ in Australia in 1949",
+          "question_type": "gap_fill",
+          "correct_answer": "government",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 36,
+          "text": "Main streets were congested and ___ (and usually straight)",
+          "question_type": "gap_fill",
+          "correct_answer": "polluted",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 37,
+          "text": "Roads had more ___",
+          "question_type": "gap_fill",
+          "correct_answer": "lanes",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 38,
+          "text": "Car use affected the ___ between people",
+          "question_type": "gap_fill",
+          "correct_answer": "relationships/relations",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 39,
+          "text": "New types of ___ were designed to attract motorists",
+          "question_type": "gap_fill",
+          "correct_answer": "advertisements/advertising/adverts/advertisement",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 40,
+          "text": "Less business in town centres because of introduction of ___",
+          "question_type": "gap_fill",
+          "correct_answer": "shopping malls/malls/shopping mall",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        }
+      ],
+      "question_images": {
+        "17": "images/mock_test_19_market_map.jpg"
+      }
+    },
+    {
+      "title": "Reading",
+      "section_type": "reading",
+      "order": 2,
+      "duration_minutes": 60,
+      "notes": {
+        "1": "<p><strong>Early adventures</strong></p>\n<ul><li>Birdseye grew up hunting and selling animals</li>\n<li>he left [[1]] for financial reasons</li>\n<li>his work in Montana was a factor in finding the cause of a widespread [[2]]</li>\n<li>he moved to Labrador, where he bought furs for a New York company</li>\n<li>he enjoyed the [[3]] of living in such a harsh environment</li></ul>\n<p><strong>A better way to freeze food</strong></p>\n<ul><li>Birdseye realised that the process of freezing and thawing food changed its taste and texture</li>\n<li>While fishing with the Inuit, he made a [[4]] that could improve frozen food</li>\n<li>In the early 20th century, the quality of frozen food was so poor that even some [[5]] couldn't serve it</li>\n<li>Birdseye found that when food was flash-frozen, the [[6]] of the cells were kept intact</li>\n<li>Taking out bones from whole fish minimised the air content of the packaging</li>\n<li>Birdseye also created a new kind of [[7]] and glue for packaging</li>\n<li>Because supermarkets and kitchens lacked freezers, frozen food was not part of the typical American diet before the late 1940s</li></ul>",
+        "24": "<div class=\"pdf-summary summary-sentences\">\n<p>Kudzu has reduced the [[24]] of certain areas in the south east of the USA.</p>\n<p>Some introduced species present a low level of threat if they remain within a small area and do not disturb the [[25]] of the surrounding ecosystem.</p>\n<p>The effect of invasive jellyfish in the Black Sea was greater than that of [[26]] from factories.</p>\n</div>"
+      },
+      "content": "<h2>Clarence Birdseye and the Development of Frozen Food</h2><p>Born in 1886 in New York, the American naturalist Clarence Birdseye had an instinctive curiosity, a love of food, and a strong entrepreneurial streak. At the age of ten, he was hunting, selling live animals, and teaching himself taxidermy, the art of preserving and mounting the skins of animals. He studied science in college, but had to drop out because tuition was too expensive. Forced to support himself, he moved west, where he worked in Montana as an assistant naturalist, capturing small mammals to study the parasites that they often carried in their fur. Eventually, partly as a result of this research, the source of a prevalent disease was isolated.</p><p>Within a few years, Birdseye moved to the arctic tundra of Labrador, in what is now northern Canada, where he worked for several years as a fur trader. He spent much of his time among the local trappers who worked year-round in the icy wilderness, and he rode long journeys with a nine-dog sled to purchase goods that were exported to a company in New York. It appeared that Birdseye relished the challenge that came with the cold climate and rugged landscape of Labrador.</p><p>However, the food in Labrador left a great deal to be desired. The bleak climate meant that everything he ate during the winter was either from cans or frozen. When the frozen food was thawed, Birdseye found it to be tasteless. What’s more, the texture of the food became mushy and unappealing. Other than fish, there were no fresh sources of food, so the naturalist took up ice fishing with some of the local Inuit people, carving holes in frozen lakes and casting a line for trout. With air temperatures so far below zero, a fish pulled out of the lake would freeze solid in a matter of seconds. But when he thawed out the frozen trout, Birdseye found it tasted far fresher than the usual food he was used to eating. Unwittingly, the young adventurer had made a powerful discovery. He would come to realize that the dramatic difference in taste was all due to the speed of the freezing process, or what we call ‘flash freezing’, and that by recreating the science, he could make high-quality frozen food.</p><p>In the first decades of the 20th century, the frozen-food business was considered to be the very bottom of the barrel. Frozen food was terrible. In fact, it was even banned in New York State prisons for being beneath the culinary standard of convicts. A key problem was that the food was being frozen at relatively high temperatures, often just a few degrees below freezing. A slow freeze allowed ice to form larger crystals that broke the membranes surrounding and protecting each of the cells within the food. When the food was defrosted, the ice crystals melted and the juice would leak out. But flash freezing avoided this problem, plus scientific advances had made it possible to artificially produce temperatures that were much like Birdseye had experienced in Labrador. By the early 1920s, Birdseye had created a flash-freezing process using cartons of fish, stacked and frozen at minus 40 degrees Celsius.</p><p>Birdseye was also concerned about eliminating the little air pockets that in whole fish could harbor bacteria and lead to decomposition. So a key part of his original 1924 process called for removing the bones, which allowed the fish parts to be tightly packed into rectangular fiberboard boxes. Birdseye had to pioneer almost everything else in his process as well. This included inventing a glue for the packaging boxes to withstand the changes in temperature, as well as a waterproof ink for the labels. He found that just about anything he froze with his method — fruit, meat, vegetables — would be remarkably fresh after thawing.</p><p>Frozen food was still more than a decade away from becoming common in the average diet across the United States. This required a critical mass of freezers — in supermarkets and home kitchens — that wouldn’t be available until the late 1940s. But Birdseye’s experiments were so promising that in 1929, his company, General Seafood, was acquired by the Postum Cereal Company. His adventures in ice fishing had made him a multimillionaire.</p><p>In our current age of locally sourced food production, frozen food has fallen out of favor with the public. But the advent of flash-frozen food had a positive impact on the American economy and the health of everyday people. It extended distribution across the entire country so that fish caught in the North Atlantic could be eaten in distant cities like Denver or Dallas. And produce harvested in summer could be consumed months later. By the mid-20th century, frozen food was a worldwide phenomenon.</p><p>In fact, while nutritionists today would prefer we eat fresh food grown locally, they acknowledge the value of frozen food. And scientists at the University of Chester in England came to the same conclusion after performing tests on the nutritional value of frozen produce. They found in many cases that frozen fruits and vegetables are more nutritious and healthier than the regular unfrozen variety sold in stores. This is because the minute a fruit or vegetable is harvested, it begins to decay. But, as most frozen fruits and vegetables are flash-frozen within hours of their harvest, at their peak of ripeness, this locks in many of the important nutrients. Meanwhile, the unfrozen produce can undergo change while being transported thousands of kilometers over several days. In one report, the vitamin C content in raspberries frozen for a year was compared to that of unfrozen raspberries stored in a refrigerator for three days. Their levels of vitamin C were nearly the same.</p><h2>The impact of invasive species</h2><p><strong>A</strong>&nbsp;&nbsp;Invasive species are among the leading threats to the native wildlife of most countries, with approximately 42 percent of endangered species at risk from them. Invasive species can be any kind of organism - for example, a mammal, amphibian, fish, insect or plant - that is not native to an ecosystem. Often they reproduce and spread with great speed. Contrary to popular belief, a plant or animal classified as an invasive species does not necessarily originate in another country. For example, lake trout are native to the Great Lakes of North America, but are considered to be an invasive species in Yellowstone Lake in Wyoming because they compete with native cutthroat trout for habitat.</p><p><strong>B</strong>&nbsp;&nbsp;When a new species is introduced into an ecosystem, native wildlife may struggle to compete with it for food and other resources. Invasive species can change the food web in an ecosystem by destroying or replacing native food sources, while providing little or no food for local wildlife. In extreme cases, the invader may prey on the native species. Above all, invasive species threaten biodiversity in many habitats. For instance, the climbing plant species kudzu (which is native to East Asia) can easily replace a habitat that had a wide range of plants with a monoculture consisting solely of kudzu, as has started to happen in the south east of the USA.</p><p><strong>C</strong>&nbsp;&nbsp;The phenomenon is not an exclusively modern one. Humans have always transferred a variety of species from one region to another, but the development of rapid means of transportation has increased the frequency of such introductions. Aquatic organisms can be shipped across the oceans, while insects can easily get into the wooden crates that are transported around the world in this way. In addition, climate change has enabled some invasive plant species to colonise new areas. Other invasive species include pets such as snakes or turtles which are intentionally set free into the wild.</p><p><strong>D</strong>&nbsp;&nbsp;Invasive species do not all present the same level of threat to native ecosystems and can be classified into three types. The first of these may be introduced species which can maintain themselves in a limited range of habitats without upsetting the ecological equilibrium of the area. Some scientists have even argued that in these cases the introduction enhances the diversity of animal and plant life in that specific area. A second group of invaders present a greater threat because their spread is at the expense of one native species. The North American grey squirrel, for example, was introduced to the UK in 1876 largely because wealthy landowners thought it would be a fashionable and attractive addition to the local wildlife on their estates. It spread widely, leading directly to the dramatic decline in the population of the native red squirrel. However, it would appear that this is the only definite negative impact of the grey squirrel.</p><p><strong>E</strong>&nbsp;&nbsp;There is a third level of threat in which the dominance of the introduced species has an extremely destructive effect on the entire ecosystem. One of the most damaging examples involved a species of comb jellyfish. Native to estuaries along the western Atlantic coast from the northern United States to the Valdés peninsula in Argentina, this species was released from a ship into the Black Sea in Eastern Europe in 1982, almost certainly by accident. The Black Sea has levels of industrial waste which are by international standards exceptionally high. Despite this, fishing boats were still able to catch healthy numbers of fish. But when the invading jellyfish underwent a population explosion in the space of just six years, the entire marine ecosystem was transformed, and fish numbers declined dramatically because they were in competition with the jellyfish, preying on exactly the same microscopic creatures. The jellyfish had a more serious impact on the ecosystem than the heavily polluted water.</p><p><strong>F</strong>&nbsp;&nbsp;More than a century after its introduction outside its native range on the Amazon river in South America, a plant known as a water hyacinth can be found in tropical lakes, streams, and rivers around the world. Its beauty attracted botanists seeking exotic plants for botanical gardens and they imported it to a horticultural exhibition in New Orleans in 1884. Visitors were so impressed they planted it in many locations during the 1880s and 1890s, resulting in the aquatic ecosystems of the south eastern United States being progressively colonized by vast, floating, dense carpets of water hyacinth. Today it is present around the globe, damaging boat engines and even blocking cooling pipes for power plants, occasionally leading to massive blackouts. The impact of the water hyacinth on native water plants is largely unstudied, as is unfortunately the case for most ecosystems invaded by new plant species.</p><p><strong>G</strong>&nbsp;&nbsp;In the United States, more than 7,000 introduced species have established themselves, of which at least 15 percent cause ecological damage. As the number of invasive species expands, legislation to deal with this problem is rare or non-existent in the majority of countries. Unfortunately, ordinary people outside the scientific community have a very limited understanding of the threat posed by invasive species, which means that other environmental threats receive considerably more media attention. The introduction of new species can initially seem highly desirable, but the full extent of their impact is consistently underestimated.</p><p><strong>H</strong>&nbsp;&nbsp;Although ultimately measures need to be taken at an international level, limited action is possible by individuals. One way is for people to plant native plants in their gardens rather than species from abroad. It is also useful to learn to identify invasive species, and report any sightings to wildlife organisations. Regularly cleaning clothing, boots, boats, tires, and any other equipment regularly used outdoors can remove insects and plant parts that may introduce invasive species into new locations.</p><h2>Asian space: return of an Asian invention</h2><p><strong>A</strong>&nbsp;&nbsp;Planet Earth is today circled by scores of satellites, orbiting like tiny moons after being sent aloft by rockets to perform a variety of useful tasks. Their story began long ago but rocket technology has progressed considerably since the days when bamboo poles filled with gunpowder were first used in China as fireworks around 500 BC, and since the Sung dynasty when rockets were first used to repel invaders at the battle of Kaifeng (Kai-fung-fu) in AD 1232. In Asia in recent years there has been a dramatic growth in space activities both in the utilisation of space-based services and the production of satellites and launchers. This rapid expansion has led many analysts to predict that Asia will become an important provider of services in space.</p><p><strong>B</strong>&nbsp;&nbsp;Worldwide there have been dramatic developments in space technology, and these have been eagerly embraced by Asian nations, which have found them to be especially adaptable for their particular problems. Asia, and Southeast Asia in particular, experiences recurrent large-scale environmental problems including storms and flooding, forest fires, and crop failures. The space application that has attracted the most attention in this region, therefore, is remote sensing. Remote sensing satellites, equipped with instruments to take photographs of the ground using different wavelengths, provide essential information about natural ground cover and planted crops, and this information facilitates work in environmental management, disaster prevention, and sustainable planning.</p><p><strong>C</strong>&nbsp;&nbsp;Imaginative and innovative applications of satellites are constantly being explored, with potentially revolutionary effects. To take a specific example, small antennas no more than 40 cm across and 15 cm high are embedded in slabs of stone, which are themselves embedded in the earth. Every 15 seconds a global positioning system measures the distance between each antenna and a satellite. The data is transferred to one of 200 monitoring stations around the world and provide a constant flow of information invaluable for the prediction of earthquakes. Asian nations have also eagerly embraced satellite technology in the field of health and telemedicine: patients in remote rural communities can be diagnosed and carers can be advised on medical treatment. Such things as pictures of the patient, pulse rate, temperature, blood pressure and blood oxygen can be monitored and transmitted to doctors thousands of kilometres away for reliable diagnosis and advice. There have also been beneficial advances in distance education programs, and agricultural planning and production have improved.</p><p><strong>D</strong>&nbsp;&nbsp;Access to the benefits of satellites was not always as straightforward as it might seem today. For decades, Japan has been the dominant space power in Asia. To achieve its pre-eminence, however, Japan had to face serious time-consuming technological challenges and high risks through many trials. This experimentation was problematic at first because Japan based its satellite manufacturing on traditional and very expensive Western military technological practices.</p><p><strong>E</strong>&nbsp;&nbsp;In more recent times, fundamental changes in satellites have dramatically reduced costs. ‘Small satellites’ have given Asian countries a way to develop low-cost satellite technology and rapidly establish a space capability of their own. The new entrants in the industry are able to shorten the time for trials by as much as a decade or more. Small satellites, which have opened the space age to developing countries, are classified in three groups: nano satellites have a mass less than 10 kg, micro satellites range from 10 to 100 kg and mini satellites are between 100 and 500 kg. Such is the appeal of small satellites that low-cost launcher rockets are being developed exclusively for mini satellites. The saving is even greater for nano and micro satellites, which can be launched as secondary passengers, hitching a ride on large launchers with pay-load to spare. Small satellites allow individual countries to select more convenient orbits for their own particular purposes. A low polar orbit is good for mapping. As the earth rotates from west to east, the satellite orbits north and south allowing it repeatedly to photograph any chosen parts of the Earth’s surface.</p><p><strong>F</strong>&nbsp;&nbsp;Space technology in Asia has been facilitated by the competitive commercial sector and its production of low-cost mini satellites. The globalisation of industrial and financial markets has improved avenues for transferring technological innovation, and the availability of ready-made commercial technology may well result in a highly competitive Asian satellite industry. The laws of physics are the same all over the world, and the principles of electronics and mechanics know no political or cultural boundaries. However, engineering practice and management practice are not so readily transferable but are influenced by education, culture and history. These practices have an effect on costs, lead times, product designs and, eventually, international sales. Nevertheless, it can be expected that the acquisition of technical expertise, combined with the world-renowned Japanese manufacturing and management techniques, will soon produce world-class satellites at reduced costs.</p>",
+      "questions": [
+        {
+          "order": 1,
+          "text": "[Clarence Birdseye and the Frozen Food Industry] Complete the notes. Choose ONE WORD ONLY from the passage for each answer.\nhe left ___ for financial reasons",
+          "question_type": "gap_fill",
+          "correct_answer": "college",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 2,
+          "text": "his work in Montana was a factor in finding the cause of a widespread ___",
+          "question_type": "gap_fill",
+          "correct_answer": "disease",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 3,
+          "text": "he enjoyed the ___ of living in such a harsh environment",
+          "question_type": "gap_fill",
+          "correct_answer": "challenge",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 4,
+          "text": "While fishing with the Inuit, he made a ___ that could improve frozen food",
+          "question_type": "gap_fill",
+          "correct_answer": "discovery",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 5,
+          "text": "In the early 20th century, the quality of frozen food was so poor that even some ___ couldn't serve it",
+          "question_type": "gap_fill",
+          "correct_answer": "prisons",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 6,
+          "text": "Birdseye found that when food was flash-frozen, the ___ of the cells were kept intact",
+          "question_type": "gap_fill",
+          "correct_answer": "membranes",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 7,
+          "text": "Birdseye also created a new kind of ___ and glue for packaging",
+          "question_type": "gap_fill",
+          "correct_answer": "ink",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 8,
+          "text": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\nThe public today has a positive view of frozen foods.",
+          "question_type": "mcq",
+          "correct_answer": "FALSE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 9,
+          "text": "Most North Atlantic fish are caught during the summer.",
+          "question_type": "mcq",
+          "correct_answer": "NOT GIVEN",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 10,
+          "text": "Nutritionists and university scientists disagree about whether frozen food is beneficial.",
+          "question_type": "mcq",
+          "correct_answer": "FALSE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 11,
+          "text": "Produce can lose nutrients soon after being picked.",
+          "question_type": "mcq",
+          "correct_answer": "TRUE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 12,
+          "text": "Most produce that is going to be frozen is picked when it's perfectly ripe.",
+          "question_type": "mcq",
+          "correct_answer": "TRUE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 13,
+          "text": "Raspberries are among the best sources of vitamin C.",
+          "question_type": "mcq",
+          "correct_answer": "NOT GIVEN",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 14,
+          "text": "[The impact of invasive species] Which paragraph contains the following information? Write the correct letter, A–H.\na suggestion that people have moved numerous species across the globe throughout history",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "key": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "key": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "key": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "key": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "key": "F",
+              "text": "Paragraph F"
+            },
+            {
+              "key": "G",
+              "text": "Paragraph G"
+            },
+            {
+              "key": "H",
+              "text": "Paragraph H"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 15,
+          "text": "an example of how an ecosystem can be damaged very rapidly",
+          "question_type": "matching",
+          "correct_answer": "E",
+          "options": [
+            {
+              "key": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "key": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "key": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "key": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "key": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "key": "F",
+              "text": "Paragraph F"
+            },
+            {
+              "key": "G",
+              "text": "Paragraph G"
+            },
+            {
+              "key": "H",
+              "text": "Paragraph H"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 16,
+          "text": "a description of what can be done to restrict the spread of invasive species",
+          "question_type": "matching",
+          "correct_answer": "H",
+          "options": [
+            {
+              "key": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "key": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "key": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "key": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "key": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "key": "F",
+              "text": "Paragraph F"
+            },
+            {
+              "key": "G",
+              "text": "Paragraph G"
+            },
+            {
+              "key": "H",
+              "text": "Paragraph H"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 17,
+          "text": "a reference to the lack of research on the effects of some invasive species",
+          "question_type": "matching",
+          "correct_answer": "F",
+          "options": [
+            {
+              "key": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "key": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "key": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "key": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "key": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "key": "F",
+              "text": "Paragraph F"
+            },
+            {
+              "key": "G",
+              "text": "Paragraph G"
+            },
+            {
+              "key": "H",
+              "text": "Paragraph H"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 18,
+          "text": "a mention of a current lack of public awareness of the problem of invasive species",
+          "question_type": "matching",
+          "correct_answer": "G",
+          "options": [
+            {
+              "key": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "key": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "key": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "key": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "key": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "key": "F",
+              "text": "Paragraph F"
+            },
+            {
+              "key": "G",
+              "text": "Paragraph G"
+            },
+            {
+              "key": "H",
+              "text": "Paragraph H"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 19,
+          "text": "that an introduced species may benefit a specific ecosystem",
+          "question_type": "matching",
+          "correct_answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "Paragraph A"
+            },
+            {
+              "key": "B",
+              "text": "Paragraph B"
+            },
+            {
+              "key": "C",
+              "text": "Paragraph C"
+            },
+            {
+              "key": "D",
+              "text": "Paragraph D"
+            },
+            {
+              "key": "E",
+              "text": "Paragraph E"
+            },
+            {
+              "key": "F",
+              "text": "Paragraph F"
+            },
+            {
+              "key": "G",
+              "text": "Paragraph G"
+            },
+            {
+              "key": "H",
+              "text": "Paragraph H"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 20,
+          "text": "Choose TWO letters, A–E.\nWhich TWO reasons for the spread of invasive species are mentioned in the text?",
+          "question_type": "mcq",
+          "correct_answer": "D/E",
+          "options": [
+            {
+              "key": "A",
+              "text": "the wish to eliminate undesirable native species"
+            },
+            {
+              "key": "B",
+              "text": "the recent expansion of international trade in agricultural products"
+            },
+            {
+              "key": "C",
+              "text": "a lack of checks on some of the cargo on board ships"
+            },
+            {
+              "key": "D",
+              "text": "the deliberate release of non-native animals"
+            },
+            {
+              "key": "E",
+              "text": "an extension of their geographical range as a result of global warming"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 21,
+          "text": "Select the second answer.",
+          "question_type": "mcq",
+          "correct_answer": "D/E",
+          "options": [
+            {
+              "key": "A",
+              "text": "the wish to eliminate undesirable native species"
+            },
+            {
+              "key": "B",
+              "text": "the recent expansion of international trade in agricultural products"
+            },
+            {
+              "key": "C",
+              "text": "a lack of checks on some of the cargo on board ships"
+            },
+            {
+              "key": "D",
+              "text": "the deliberate release of non-native animals"
+            },
+            {
+              "key": "E",
+              "text": "an extension of their geographical range as a result of global warming"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 22,
+          "text": "Choose TWO letters, A–E.\nWhich TWO statements does the writer make about the water hyacinth?",
+          "question_type": "mcq",
+          "correct_answer": "B/D",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is native to almost every region of the world."
+            },
+            {
+              "key": "B",
+              "text": "It was brought to North America in the late nineteenth century."
+            },
+            {
+              "key": "C",
+              "text": "Its beauty has led people to ignore the negative effects it has."
+            },
+            {
+              "key": "D",
+              "text": "Its spread has caused some practical problems in recent years."
+            },
+            {
+              "key": "E",
+              "text": "Scientists recommended its introduction to the USA."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 23,
+          "text": "Select the second answer.",
+          "question_type": "mcq",
+          "correct_answer": "B/D",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is native to almost every region of the world."
+            },
+            {
+              "key": "B",
+              "text": "It was brought to North America in the late nineteenth century."
+            },
+            {
+              "key": "C",
+              "text": "Its beauty has led people to ignore the negative effects it has."
+            },
+            {
+              "key": "D",
+              "text": "Its spread has caused some practical problems in recent years."
+            },
+            {
+              "key": "E",
+              "text": "Scientists recommended its introduction to the USA."
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 24,
+          "text": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.\nKudzu has reduced the ___ of certain areas in the south east of the USA.",
+          "question_type": "gap_fill",
+          "correct_answer": "biodiversity",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 25,
+          "text": "Some introduced species present a low level of threat if they remain within a small area and do not disturb the ___ of the surrounding ecosystem.",
+          "question_type": "gap_fill",
+          "correct_answer": "equilibrium",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 26,
+          "text": "The effect of invasive jellyfish in the Black Sea was greater than that of ___ from factories.",
+          "question_type": "gap_fill",
+          "correct_answer": "waste",
+          "options": [],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 27,
+          "text": "[Asian space: return of an Asian invention] Choose the correct heading for each section from the list of headings.\nSection A",
+          "question_type": "matching",
+          "correct_answer": "iii",
+          "options": [
+            {
+              "key": "i",
+              "text": "Asian need for new space technology"
+            },
+            {
+              "key": "ii",
+              "text": "Independence through the greater adaptability of satellites"
+            },
+            {
+              "key": "iii",
+              "text": "Ancient inventions linked to the future"
+            },
+            {
+              "key": "iv",
+              "text": "An early start but slow initial progress"
+            },
+            {
+              "key": "v",
+              "text": "Non-technical factors affecting Asia's entry to the space age"
+            },
+            {
+              "key": "vi",
+              "text": "Application of rocket technology to warfare"
+            },
+            {
+              "key": "vii",
+              "text": "New and wide-ranging uses of space technology"
+            },
+            {
+              "key": "viii",
+              "text": "The difficulty of identifying types of satellites"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 28,
+          "text": "Section B",
+          "question_type": "matching",
+          "correct_answer": "i",
+          "options": [
+            {
+              "key": "i",
+              "text": "Asian need for new space technology"
+            },
+            {
+              "key": "ii",
+              "text": "Independence through the greater adaptability of satellites"
+            },
+            {
+              "key": "iii",
+              "text": "Ancient inventions linked to the future"
+            },
+            {
+              "key": "iv",
+              "text": "An early start but slow initial progress"
+            },
+            {
+              "key": "v",
+              "text": "Non-technical factors affecting Asia's entry to the space age"
+            },
+            {
+              "key": "vi",
+              "text": "Application of rocket technology to warfare"
+            },
+            {
+              "key": "vii",
+              "text": "New and wide-ranging uses of space technology"
+            },
+            {
+              "key": "viii",
+              "text": "The difficulty of identifying types of satellites"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 29,
+          "text": "Section C",
+          "question_type": "matching",
+          "correct_answer": "vii",
+          "options": [
+            {
+              "key": "i",
+              "text": "Asian need for new space technology"
+            },
+            {
+              "key": "ii",
+              "text": "Independence through the greater adaptability of satellites"
+            },
+            {
+              "key": "iii",
+              "text": "Ancient inventions linked to the future"
+            },
+            {
+              "key": "iv",
+              "text": "An early start but slow initial progress"
+            },
+            {
+              "key": "v",
+              "text": "Non-technical factors affecting Asia's entry to the space age"
+            },
+            {
+              "key": "vi",
+              "text": "Application of rocket technology to warfare"
+            },
+            {
+              "key": "vii",
+              "text": "New and wide-ranging uses of space technology"
+            },
+            {
+              "key": "viii",
+              "text": "The difficulty of identifying types of satellites"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 30,
+          "text": "Section D",
+          "question_type": "matching",
+          "correct_answer": "iv",
+          "options": [
+            {
+              "key": "i",
+              "text": "Asian need for new space technology"
+            },
+            {
+              "key": "ii",
+              "text": "Independence through the greater adaptability of satellites"
+            },
+            {
+              "key": "iii",
+              "text": "Ancient inventions linked to the future"
+            },
+            {
+              "key": "iv",
+              "text": "An early start but slow initial progress"
+            },
+            {
+              "key": "v",
+              "text": "Non-technical factors affecting Asia's entry to the space age"
+            },
+            {
+              "key": "vi",
+              "text": "Application of rocket technology to warfare"
+            },
+            {
+              "key": "vii",
+              "text": "New and wide-ranging uses of space technology"
+            },
+            {
+              "key": "viii",
+              "text": "The difficulty of identifying types of satellites"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 31,
+          "text": "Section E",
+          "question_type": "matching",
+          "correct_answer": "ii",
+          "options": [
+            {
+              "key": "i",
+              "text": "Asian need for new space technology"
+            },
+            {
+              "key": "ii",
+              "text": "Independence through the greater adaptability of satellites"
+            },
+            {
+              "key": "iii",
+              "text": "Ancient inventions linked to the future"
+            },
+            {
+              "key": "iv",
+              "text": "An early start but slow initial progress"
+            },
+            {
+              "key": "v",
+              "text": "Non-technical factors affecting Asia's entry to the space age"
+            },
+            {
+              "key": "vi",
+              "text": "Application of rocket technology to warfare"
+            },
+            {
+              "key": "vii",
+              "text": "New and wide-ranging uses of space technology"
+            },
+            {
+              "key": "viii",
+              "text": "The difficulty of identifying types of satellites"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 32,
+          "text": "Section F",
+          "question_type": "matching",
+          "correct_answer": "v",
+          "options": [
+            {
+              "key": "i",
+              "text": "Asian need for new space technology"
+            },
+            {
+              "key": "ii",
+              "text": "Independence through the greater adaptability of satellites"
+            },
+            {
+              "key": "iii",
+              "text": "Ancient inventions linked to the future"
+            },
+            {
+              "key": "iv",
+              "text": "An early start but slow initial progress"
+            },
+            {
+              "key": "v",
+              "text": "Non-technical factors affecting Asia's entry to the space age"
+            },
+            {
+              "key": "vi",
+              "text": "Application of rocket technology to warfare"
+            },
+            {
+              "key": "vii",
+              "text": "New and wide-ranging uses of space technology"
+            },
+            {
+              "key": "viii",
+              "text": "The difficulty of identifying types of satellites"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 33,
+          "text": "Complete each sentence with the correct ending, A–G.\nSoutheast Asian countries wish to photograph vegetation from above because",
+          "question_type": "matching",
+          "correct_answer": "G",
+          "options": [
+            {
+              "key": "A",
+              "text": "they are seeking plants with medicinal value"
+            },
+            {
+              "key": "B",
+              "text": "they can take pictures of any area required"
+            },
+            {
+              "key": "C",
+              "text": "they depend on what has happened in the past"
+            },
+            {
+              "key": "D",
+              "text": "they do not take up a lot of space aboard rockets"
+            },
+            {
+              "key": "E",
+              "text": "they have locations that are difficult to reach"
+            },
+            {
+              "key": "F",
+              "text": "they help students with their studies"
+            },
+            {
+              "key": "G",
+              "text": "they suffer from such things as forest fires"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 34,
+          "text": "Asian countries are interested in advances in medical treatment using satellite technology because",
+          "question_type": "matching",
+          "correct_answer": "E",
+          "options": [
+            {
+              "key": "A",
+              "text": "they are seeking plants with medicinal value"
+            },
+            {
+              "key": "B",
+              "text": "they can take pictures of any area required"
+            },
+            {
+              "key": "C",
+              "text": "they depend on what has happened in the past"
+            },
+            {
+              "key": "D",
+              "text": "they do not take up a lot of space aboard rockets"
+            },
+            {
+              "key": "E",
+              "text": "they have locations that are difficult to reach"
+            },
+            {
+              "key": "F",
+              "text": "they help students with their studies"
+            },
+            {
+              "key": "G",
+              "text": "they suffer from such things as forest fires"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 35,
+          "text": "Satellites in polar orbits are useful for mapping because",
+          "question_type": "matching",
+          "correct_answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "they are seeking plants with medicinal value"
+            },
+            {
+              "key": "B",
+              "text": "they can take pictures of any area required"
+            },
+            {
+              "key": "C",
+              "text": "they depend on what has happened in the past"
+            },
+            {
+              "key": "D",
+              "text": "they do not take up a lot of space aboard rockets"
+            },
+            {
+              "key": "E",
+              "text": "they have locations that are difficult to reach"
+            },
+            {
+              "key": "F",
+              "text": "they help students with their studies"
+            },
+            {
+              "key": "G",
+              "text": "they suffer from such things as forest fires"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 36,
+          "text": "Management practices are not universally adaptable because",
+          "question_type": "matching",
+          "correct_answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "they are seeking plants with medicinal value"
+            },
+            {
+              "key": "B",
+              "text": "they can take pictures of any area required"
+            },
+            {
+              "key": "C",
+              "text": "they depend on what has happened in the past"
+            },
+            {
+              "key": "D",
+              "text": "they do not take up a lot of space aboard rockets"
+            },
+            {
+              "key": "E",
+              "text": "they have locations that are difficult to reach"
+            },
+            {
+              "key": "F",
+              "text": "they help students with their studies"
+            },
+            {
+              "key": "G",
+              "text": "they suffer from such things as forest fires"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 37,
+          "text": "Do the following statements agree with the information given in Reading Passage 3? Write TRUE, FALSE or NOT GIVEN.\nIn 500 BC rockets were used in battle in China.",
+          "question_type": "mcq",
+          "correct_answer": "FALSE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 38,
+          "text": "The distance between satellites and antennas on Earth can be used to detect movement in the Earth's crust.",
+          "question_type": "mcq",
+          "correct_answer": "TRUE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 39,
+          "text": "Distance education has increased literacy levels in Asia.",
+          "question_type": "mcq",
+          "correct_answer": "NOT GIVEN",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        },
+        {
+          "order": 40,
+          "text": "Commercial competition prevents technological innovation spreading.",
+          "question_type": "mcq",
+          "correct_answer": "FALSE",
+          "options": [
+            {
+              "key": "TRUE",
+              "text": "True"
+            },
+            {
+              "key": "FALSE",
+              "text": "False"
+            },
+            {
+              "key": "NOT GIVEN",
+              "text": "Not Given"
+            }
+          ],
+          "explanation": "",
+          "word_limit": 0,
+          "model_answer": ""
+        }
+      ]
+    },
+    {
+      "title": "Writing",
+      "section_type": "writing",
+      "order": 3,
+      "duration_minutes": 60,
+      "image": "images/mock_test_19_task1.jpg",
+      "content": "",
+      "questions": [
+        {
+          "order": 1,
+          "text": "The graph below shows the production of three forest industry products in a European country, namely timber, pulp, and paper, from 1980 to 2000. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+          "question_type": "writing_task",
+          "correct_answer": "",
+          "options": [],
+          "explanation": "",
+          "word_limit": 150,
+          "model_answer": ""
+        },
+        {
+          "order": 2,
+          "text": "In some countries the average weight of people is increasing and their levels of health and fitness are decreasing. What do you think are the causes of these problems and what measures could be taken to solve them?",
+          "question_type": "writing_task",
+          "correct_answer": "",
+          "options": [],
+          "explanation": "",
+          "word_limit": 250,
+          "model_answer": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,28 +1,36 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-11-05 08:12:14_  ·  branch: `main`
+_Updated: 2026-12-26 23:10:59_  ·  branch: `feat/panel-student-tools`
 
 ## Uncommitted changes
 ```
  M .anchor/session-state.md
+ M exams/tests.py
+?? TESTLAR/15/
+?? data/cambridge/ielts_full_mock_test_19.json
+?? data/cambridge/images/mock_test_19_market_map.jpg
+?? data/cambridge/images/mock_test_19_task1.jpg
+?? data/cambridge/images/mock_test_20_task1.jpg
+?? scripts/build_testlar15.py
 ```
 
 Diff stat:
 ```
- .anchor/session-state.md | 27 +--------------------------
- 1 file changed, 1 insertion(+), 26 deletions(-)
+ .anchor/session-state.md | 28 ++++++++--------------------
+ exams/tests.py           | 38 ++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 46 insertions(+), 20 deletions(-)
 ```
 
 ## Recent commits
 ```
-e9b4b5d feat: replace emoji with Lucide line icons across the site
-444b96f feat(tgbot): use Telegram profile photo as avatar, serve new media files
-fd2bde5 feat(panel): Telegram-style avatars, fit tables on laptops
-b1c1eae fix(panel): move sidebar toggle into menu, align topbar
-50cb403 saa
-0998533 wfa
-f6f6bc1 awf
-2e8d6c4 chore(panel): hide English section from sidebar menu
+77f5ddf feat(exams): implement "Choose TWO letters" question type with UI updates
+998ca15 Refactor listening notes and improve HTML structure
+0f138ec Refactor code structure for improved readability and maintainability
+6883253 feat(panel): student import, inactivity filters, bulk messages, exam reminders
+68bd50b feat: Enhance caching strategy for tests and improve login failure handling
+9d9f048 feat: Update writing task image and content for mock test 15
+7bdd1bb feat: Update mock test content and image source for consistency
+d71aee9 feat: Add player statistics and daily missions features with corresponding UI updates
 ```
 
 ## Resume

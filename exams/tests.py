@@ -500,6 +500,44 @@ class SeedTestlar7Tests(TestCase):
                 self.assertContains(resp, '<div class="notes-table-wrap"><table class="notes-table">')
                 self.assertContains(resp, '<div class="notes-box-title">Ohope Holiday Park: Accommodation</div>', html=True)
 
+    def test_seed_testlar15_full_mock(self):
+        """TESTLAR/15 supplies Mock 19 (Mock 20 waits for its Passage 2)."""
+        from django.core.management import call_command
+
+        call_command('seed_cambridge', file='data/cambridge/ielts_full_mock_test_19.json', stdout=io.StringIO())
+        exam = Exam.objects.get(title='IELTS Full Mock Test 19')
+        listening, reading, writing = exam.sections.order_by('order')
+        self.assertEqual(listening.questions.count(), 40)
+        self.assertEqual(reading.questions.count(), 40)
+        self.assertEqual(writing.questions.count(), 2)
+        self.assertEqual(reading.content.count('<h2>'), 3)
+        for title in ('Clarence Birdseye', 'The impact of invasive species', 'Asian space'):
+            self.assertIn(title, reading.content)
+        # Eight Birdseye paragraphs, A-H invasive species, A-F Asian space.
+        self.assertEqual(reading.content.count('<p>'), 8 + 8 + 6)
+        self.assertNotIn('<p></p>', reading.content)
+        self.assertTrue(listening.audio_file.name.endswith('listening19.mp3'))
+        self.assertEqual(set(listening.extra_data['notes']), {'1', '31'})
+        self.assertEqual(set(reading.extra_data['notes']), {'1', '24'})
+        self.assertIn('17', listening.extra_data['question_images'])
+        for section in (listening, reading):
+            orders = set(section.questions.values_list('order', flat=True))
+            for template in section.extra_data['notes'].values():
+                for gap in re.findall(r'\[\[(\d+)\]\]', template):
+                    self.assertIn(int(gap), orders)
+        self.assertEqual(
+            list(reading.questions.filter(order__in=(20, 21, 22, 23)).values_list('correct_answer', flat=True)),
+            ['D/E', 'D/E', 'B/D', 'B/D'],
+        )
+        self.assertTrue(writing.image)
+
+        user = User.objects.create_user('student15', password='pw')
+        self.client.force_login(user)
+        mark_exam_unlocked(user.pk, exam.pk)
+        resp = self.client.get(reverse('exams:take_exam', args=[exam.pk]))
+        self.assertEqual(resp.status_code, 200)
+        self.assertNotRegex(resp.content.decode(), r'\[\[\d+\]\]')
+
 
 class QuestionHeadingTests(TestCase):
     """Guruh nomi va ko'rsatmasi ("[Title] Instructions\\n…") 1-savol matniga
