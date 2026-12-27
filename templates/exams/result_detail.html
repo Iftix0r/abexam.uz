@@ -596,7 +596,7 @@ function buildCompareChart(){
   const canvas = document.getElementById('compareChart');
   if(!canvas) return;
   const labels = [{% for r in prev_results %}"{{ r.completed_at|date:'d M' }}"{% if not forloop.last %},{% endif %}{% endfor %}];
-  const data = [{% for r in prev_results %}{{ r.score }}{% if not forloop.last %},{% endif %}{% endfor %}];
+  const data = [{% for r in prev_results %}{{ r.score|stringformat:'.1f' }}{% if not forloop.last %},{% endif %}{% endfor %}];
   compareChart = new Chart(canvas.getContext('2d'),{
     type:'line',
     data:{labels,datasets:[{label:'Ball',data,borderColor:'#d32f2f',backgroundColor:'rgba(211,47,47,.1)',tension:.4,fill:true,pointBackgroundColor:'#d32f2f',pointRadius:5}]},

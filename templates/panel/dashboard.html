@@ -7,96 +7,49 @@
 {% block extra_css %}
 <style>
 .admin-dashboard{display:flex;flex-direction:column;gap:18px}
-.admin-dashboard .page-hero,.admin-dashboard .stat-grid,.admin-dashboard>.card,.admin-dashboard>.grid-2{margin-bottom:0!important}
-.admin-dashboard .page-hero{padding:26px 28px}
-.admin-dashboard .hero-title{font-size:clamp(20px,2.3vw,25px);font-weight:700}
-.admin-dashboard .hero-sub{max-width:62ch;line-height:1.5}
-.admin-dashboard .hero-actions .btn{height:36px;padding:0 12px;border-radius:8px;font-weight:500}
-.admin-dashboard .hero-actions .btn:first-child{background:#fff;color:#171717;border-color:#fff}
-.admin-dashboard .hero-actions .btn:first-child:hover{background:#f1f1f1}
-.admin-dashboard .hero-actions i{font-size:14px}
-.admin-dashboard .stat-grid{gap:12px}
-.admin-dashboard .stat-card{position:relative;padding:18px;gap:14px;min-height:112px}
-.admin-dashboard .stat-card:nth-child(1) .stat-icon{color:#818cf8!important;background:#6366f118!important;border-color:#6366f130}
-.admin-dashboard .stat-card:nth-child(2) .stat-icon{color:#60a5fa!important;background:#3b82f618!important;border-color:#3b82f630}
-.admin-dashboard .stat-card:nth-child(3) .stat-icon{color:#facc15!important;background:#eab30818!important;border-color:#eab30830}
-.admin-dashboard .stat-card:nth-child(4) .stat-icon{color:#4ade80!important;background:#22c55e18!important;border-color:#22c55e30}
-.admin-dashboard .stat-card::after{content:'›';position:absolute;right:16px;top:16px;color:var(--muted);font-size:18px;opacity:.6}
-.admin-dashboard .stat-val{font-size:24px;font-weight:700}
-.admin-dashboard .stat-label{margin-top:4px}
-.admin-dashboard .section-header{min-height:34px;margin-bottom:12px}
-.admin-dashboard .section-title{font-size:14px;font-weight:700;letter-spacing:-.01em}
-.admin-dashboard .action-grid{gap:10px}
-.admin-dashboard .action-tile{min-height:68px}
-.admin-dashboard .action-count{color:var(--primary)!important}
-.admin-dashboard .chart-wrap{height:230px}
+.admin-dashboard :is(.stat-grid,.card,.grid-2){margin-bottom:0!important}
+.dash-top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px 24px;flex-wrap:wrap}
+.dash-top h1{font-size:26px;font-weight:700;letter-spacing:-.03em;line-height:1.2}
+.dash-top p{color:var(--muted);margin-top:3px}
+.dash-top .hero-actions .btn{background:var(--surface);color:var(--text);border:1px solid var(--border);backdrop-filter:none}
+.dash-top .hero-actions .btn:hover{border-color:var(--ab-line-strong)}
+.dash-top .hero-actions .btn.btn-primary{background:var(--primary);border-color:var(--primary);color:#fff}
+.dash-top .hero-actions .btn.btn-primary:hover{background:var(--primary-dark)}
+.todo{padding:0!important;overflow:hidden}
+.todo .section-header{padding:16px 20px 0;margin-bottom:12px}
+.todo .action-ok{padding:0 20px 18px}
+.todo .action-grid{gap:1px;background:var(--border);border-top:1px solid var(--border)}
+.todo .action-tile{border:0;border-radius:0;padding:16px 20px}
+.todo .action-tile:hover{background:var(--surface2)!important}
+.todo .action-count{font-size:30px;letter-spacing:-.03em;min-width:0;padding-right:4px;color:var(--text)!important}
+.todo .action-tile.tone-red .action-count{color:var(--red)!important}
+.todo .action-label{font-size:14px}
+.stat-strip{gap:1px!important;background:var(--border);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.admin-dashboard .stat-strip .stat-card{border:0;border-radius:0!important;align-items:flex-start}
+.stat-strip a.stat-card:hover{background:var(--surface2)}
+.admin-dashboard .chart-wrap{height:240px}
 .admin-dashboard .grid-2{grid-template-columns:minmax(0,1.55fr) minmax(300px,.85fr);gap:18px}
-.admin-dashboard table th{background:transparent;padding-top:8px}
-.admin-dashboard .card{padding:20px}
-.admin-dashboard .mini-row{padding:10px 0}
-@media(max-width:1100px){.admin-dashboard .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-dashboard .grid-2{grid-template-columns:1fr}}
-@media(max-width:560px){.admin-dashboard{gap:12px}.admin-dashboard .page-hero{padding:18px}.admin-dashboard .hero-actions{width:100%}.admin-dashboard .hero-actions .btn{justify-content:center}.admin-dashboard .stat-card{min-height:0}.admin-dashboard .card{padding:16px}}
+.admin-dashboard table th{background:transparent}
+@media(max-width:1100px){.admin-dashboard .grid-2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.admin-dashboard{gap:12px}.dash-top h1{font-size:22px}.dash-top .hero-actions{grid-template-columns:1fr 1fr!important}.dash-top .hero-actions .btn-primary{grid-column:1/-1;order:-1}.stat-strip .stat-icon{display:none}}
 </style>
 {% endblock %}
 
 {% block content %}
 <div class="admin-dashboard">
-<div class="page-hero">
+<div class="dash-top">
   <div>
-    <div class="hero-title">{{ greeting }}, {{ request.user.first_name|default:request.user.username }} <i class=lc-hand></i></div>
-    <div class="hero-sub">{{ today|date:"j F, l" }}{% if todo_any %} · sizni kutayotgan ishlar bor{% else %} · hammasi joyida{% endif %}</div>
+    <h1>{{ greeting }}, {{ request.user.first_name|default:request.user.username }}</h1>
+    <p>{{ today|date:"j F, l" }}</p>
   </div>
   <div class="hero-actions">
-    <a href="{% url 'staff:dashboard' %}" class="btn btn-sm"><i class=lc-users></i> Staff panel</a>
-    <a href="{% url 'panel:exam_create' %}" class="btn btn-sm"><i class=lc-plus></i> Test yaratish</a>
-    <a href="{% url 'panel:exam_import' %}" class="btn btn-sm"><i class=lc-download></i> Testni yuklash</a>
-    <a href="{% url 'panel:attempts_live' %}" class="btn btn-sm"><i class=lc-radio></i> Jonli imtihon</a>
+    <a href="{% url 'panel:attempts_live' %}" class="btn"><i class=lc-radio></i> Jonli imtihon</a>
+    <a href="{% url 'panel:exam_import' %}" class="btn"><i class=lc-download></i> Testni yuklash</a>
+    <a href="{% url 'panel:exam_create' %}" class="btn btn-primary"><i class=lc-plus></i> Test yaratish</a>
   </div>
 </div>
 
-<div class="stat-grid">
-  <a href="{% url 'panel:users' %}" class="stat-card">
-    <div class="stat-icon" style="background:#6366f118">
-      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="1.8" d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4" stroke-width="1.8"/></svg>
-    </div>
-    <div>
-      <div class="stat-val">{{ stats.total_users|som }}</div>
-      <div class="stat-label">Foydalanuvchilar</div>
-      <div class="stat-change" style="color:var(--green)">+{{ stats.new_users }} bu oy</div>
-    </div>
-  </a>
-  <a href="{% url 'panel:exams' %}" class="stat-card">
-    <div class="stat-icon" style="background:#3b82f618">
-      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="1.8" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8" stroke-width="1.8"/></svg>
-    </div>
-    <div>
-      <div class="stat-val">{{ stats.total_exams|som }}</div>
-      <div class="stat-label">Faol imtihonlar</div>
-      <div class="stat-change" style="color:var(--muted)">O'rtacha ball: {{ stats.avg_score|floatformat:1 }}</div>
-    </div>
-  </a>
-  <a href="{% url 'panel:results' %}" class="stat-card">
-    <div class="stat-icon" style="background:#eab30818">
-      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="22,12 18,12 15,21 9,3 6,12 2,12" stroke-width="1.8"/></svg>
-    </div>
-    <div>
-      <div class="stat-val">{{ stats.total_results|som }}</div>
-      <div class="stat-label">Jami natijalar</div>
-    </div>
-  </a>
-  <a href="{% url 'panel:transactions' %}" class="stat-card">
-    <div class="stat-icon" style="background:#22c55e18">
-      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2" stroke-width="1.8"/><line x1="1" y1="10" x2="23" y2="10" stroke-width="1.8"/></svg>
-    </div>
-    <div>
-      <div class="stat-val">{{ stats.total_revenue|som }} <small>so'm</small></div>
-      <div class="stat-label">Daromad</div>
-      <div class="stat-change" style="color:var(--green)">+{{ stats.month_revenue|som }} bu oy</div>
-    </div>
-  </a>
-</div>
-
-<div class="card" style="margin-bottom:20px">
+<div class="card todo">
   <div class="section-header">
     <span class="section-title">Bajarilishi kerak</span>
     {% if request.active_attempts_count %}<a href="{% url 'panel:attempts_live' %}" class="badge badge-blue">● {{ request.active_attempts_count }} kishi hozir test yozmoqda</a>{% endif %}
@@ -131,6 +84,48 @@
   {% else %}
   <div class="action-ok">✓ Hammasi joyida — kutayotgan ish yo'q</div>
   {% endif %}
+</div>
+
+<div class="stat-grid stat-strip">
+  <a href="{% url 'panel:users' %}" class="stat-card">
+    <div class="stat-icon">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="1.8" d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4" stroke-width="1.8"/></svg>
+    </div>
+    <div>
+      <div class="stat-val">{{ stats.total_users|som }}</div>
+      <div class="stat-label">Foydalanuvchilar</div>
+      <div class="stat-change" style="color:var(--green)">+{{ stats.new_users }} bu oy</div>
+    </div>
+  </a>
+  <a href="{% url 'panel:exams' %}" class="stat-card">
+    <div class="stat-icon">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="1.8" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8" stroke-width="1.8"/></svg>
+    </div>
+    <div>
+      <div class="stat-val">{{ stats.total_exams|som }}</div>
+      <div class="stat-label">Faol imtihonlar</div>
+      <div class="stat-change" style="color:var(--muted)">O'rtacha ball: {{ stats.avg_score|floatformat:1 }}</div>
+    </div>
+  </a>
+  <a href="{% url 'panel:results' %}" class="stat-card">
+    <div class="stat-icon">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="22,12 18,12 15,21 9,3 6,12 2,12" stroke-width="1.8"/></svg>
+    </div>
+    <div>
+      <div class="stat-val">{{ stats.total_results|som }}</div>
+      <div class="stat-label">Jami natijalar</div>
+    </div>
+  </a>
+  <a href="{% url 'panel:transactions' %}" class="stat-card">
+    <div class="stat-icon">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2" stroke-width="1.8"/><line x1="1" y1="10" x2="23" y2="10" stroke-width="1.8"/></svg>
+    </div>
+    <div>
+      <div class="stat-val">{{ stats.total_revenue|som }} <small>so'm</small></div>
+      <div class="stat-label">Daromad</div>
+      <div class="stat-change" style="color:var(--green)">+{{ stats.month_revenue|som }} bu oy</div>
+    </div>
+  </a>
 </div>
 
 <!-- Chart -->
@@ -242,8 +237,8 @@ const activityChart=new Chart(ctx,{
   data:{
     labels:{{ chart_labels|safe }},
     datasets:[
-      {label:'Yangi foydalanuvchilar',data:{{ chart_users|safe }},borderColor:'#d32f2f',backgroundColor:'#d32f2f10',tension:.35,fill:true,pointBackgroundColor:'#d32f2f',pointRadius:3,pointHoverRadius:5,borderWidth:2},
-      {label:'Natijalar',data:{{ chart_results|safe }},borderColor:'#71717a',backgroundColor:'#71717a0d',tension:.35,fill:true,pointBackgroundColor:'#71717a',pointRadius:3,pointHoverRadius:5,borderWidth:2},
+      {label:'Yangi foydalanuvchilar',data:{{ chart_users|safe }},borderColor:'#d32f2f',backgroundColor:'#d32f2f10',cubicInterpolationMode:'monotone',fill:true,pointBackgroundColor:'#d32f2f',pointRadius:3,pointHoverRadius:5,borderWidth:2},
+      {label:'Natijalar',data:{{ chart_results|safe }},borderColor:'#71717a',backgroundColor:'transparent',cubicInterpolationMode:'monotone',fill:true,pointBackgroundColor:'#71717a',pointRadius:3,pointHoverRadius:5,borderWidth:2},
     ]
   },
   options:activityChartOptions()

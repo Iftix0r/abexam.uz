@@ -49,7 +49,7 @@
 .progress-bar-fill {
     height: 100%;
     border-radius: 99px;
-    background: linear-gradient(90deg, #d32f2f, #e57373);
+    background: var(--primary-color);
     transition: width 0.4s;
 }
 
@@ -59,8 +59,6 @@
     padding: 18px 28px 12px;
     font-size: 11px;
     font-weight: 800;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
     color: var(--text-muted);
     border-bottom: 1px solid var(--border-color);
 }
@@ -81,7 +79,7 @@
     font-size: 1rem; font-weight: 800;
     flex-shrink: 0;
 }
-.section-num.unlocked { background: #1a1a2e; color: #fff; }
+.section-num.unlocked { background: var(--ab-ink); color: var(--ab-surface); }
 
 .section-type-icon {
     width: 40px; height: 40px;
@@ -107,7 +105,7 @@
     padding: 8px 22px;
     border-radius: 8px;
     font-size: 13px; font-weight: 700;
-    background: #1a1a2e;
+    background: var(--primary-color);
     color: #fff;
     text-decoration: none;
     border: none; cursor: pointer;
@@ -321,4 +319,5 @@
     </a>
 
 </div>
+{% include 'partials/camera_permission.html' %}
 {% endblock %}

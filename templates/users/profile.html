@@ -5,12 +5,12 @@
 
 {% block extra_css %}
 <style>
-.profile-wrap{max-width:900px;margin:0 auto;display:grid;grid-template-columns:300px 1fr;gap:24px}
+.profile-wrap{display:grid;grid-template-columns:300px 1fr;gap:24px}
 .profile-wrap>*{min-width:0}
 @media (max-width:768px){.profile-wrap{grid-template-columns:1fr}}
-.pcard{background:var(--card-bg);border:1px solid var(--border-color);border-radius:20px;padding:24px}
+.pcard{background:var(--card-bg);border:1px solid var(--border-color);border-radius:14px;padding:22px}
 .form-group{margin-bottom:16px}
-.form-group label{display:block;font-size:12px;color:var(--text-muted);margin-bottom:6px;font-weight:500}
+.form-group label{display:block;font-size:13px;color:var(--text-color);margin-bottom:6px;font-weight:500}
 .form-input{width:100%;background:var(--tint-a);border:1px solid var(--border-color);border-radius:10px;padding:10px 14px;color:var(--text-color);font-size:14px;outline:none;transition:.2s}
 .form-input:focus{border-color:var(--primary-color)}
 .stat-mini{background:var(--tint-a);border-radius:12px;padding:14px;text-align:center}
@@ -23,7 +23,7 @@
 
 {% block content %}
 <div style="margin-bottom:28px">
-  <h1 style="font-size:22px;font-weight:700">Shaxsiy profil</h1>
+  <h1 style="font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:700;letter-spacing:-.03em">Shaxsiy profil</h1>
   <p style="color:var(--text-muted);font-size:14px;margin-top:4px">Ma'lumotlaringizni boshqaring</p>
 </div>
 
@@ -52,18 +52,18 @@
 
     <!-- Stats -->
     <div class="pcard">
-      <div style="font-size:12px;font-weight:600;color:var(--text-muted);margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em">Statistika</div>
+      <div style="font-size:14px;font-weight:600;margin-bottom:12px">Statistika</div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
         <div class="stat-mini">
-          <div class="stat-mini-val" style="color:var(--primary-color)">{{ stats.total_tests|default:0 }}</div>
+          <div class="stat-mini-val">{{ stats.total_tests|default:0 }}</div>
           <div class="stat-mini-label">Imtihonlar</div>
         </div>
         <div class="stat-mini">
-          <div class="stat-mini-val" style="color:#22c55e">{{ stats.avg_score|floatformat:1|default:"—" }}</div>
+          <div class="stat-mini-val">{{ stats.avg_score|floatformat:1|default:"—" }}</div>
           <div class="stat-mini-label">O'rtacha ball</div>
         </div>
         <div class="stat-mini" style="grid-column:span 2">
-          <div class="stat-mini-val" style="color:#eab308">{{ user.balance|som }} so'm</div>
+          <div class="stat-mini-val">{{ user.balance|som }} so'm</div>
           <div class="stat-mini-label">Balans</div>
         </div>
       </div>
@@ -71,26 +71,26 @@
 
     <!-- Quick links -->
     <div class="pcard">
-      <div style="font-size:12px;font-weight:600;color:var(--text-muted);margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em">Tezkor harakatlar</div>
+      <div style="font-size:14px;font-weight:600;margin-bottom:12px">Tezkor harakatlar</div>
       <div style="display:flex;flex-direction:column;gap:8px">
-        <a href="{% url 'exams_list' %}" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:var(--tint-a);font-size:13px;color:var(--text-color)">
-          <i data-lucide="file-text" style="width:15px;color:var(--primary-color)"></i> Imtihonlarga o'tish
+        <a href="{% url 'exams_list' %}" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:9px;background:var(--tint-a);font-size:13.5px;color:var(--text-color);text-decoration:none">
+          <i data-lucide="file-text" style="width:15px;color:var(--text-muted)"></i> Imtihonlarga o'tish
         </a>
-        <a href="{% url 'results_list' %}" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:var(--tint-a);font-size:13px;color:var(--text-color)">
-          <i data-lucide="trending-up" style="width:15px;color:#22c55e"></i> Natijalarim
+        <a href="{% url 'results_list' %}" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:9px;background:var(--tint-a);font-size:13.5px;color:var(--text-color);text-decoration:none">
+          <i data-lucide="trending-up" style="width:15px;color:var(--text-muted)"></i> Natijalarim
         </a>
-        <a href="{% url 'users:password_change' %}" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:var(--tint-a);font-size:13px;color:var(--text-color)">
-          <i data-lucide="lock" style="width:15px;color:#eab308"></i> Parolni o'zgartirish
+        <a href="{% url 'users:password_change' %}" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:9px;background:var(--tint-a);font-size:13.5px;color:var(--text-color);text-decoration:none">
+          <i data-lucide="lock" style="width:15px;color:var(--text-muted)"></i> Parolni o'zgartirish
         </a>
-        <a href="{% url 'premium' %}" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:var(--tint-a);font-size:13px;color:var(--text-color)">
-          <i data-lucide="gem" style="width:15px;color:#f59e0b"></i> AB Premium
+        <a href="{% url 'premium' %}" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:9px;background:var(--tint-a);font-size:13.5px;color:var(--text-color);text-decoration:none">
+          <i data-lucide="gem" style="width:15px;color:var(--text-muted)"></i> AB Premium
         </a>
-        <a href="{% if user.telegram %}{% url 'telegram' %}{% else %}{% url 'tgbot:link' %}{% endif %}"{% if not user.telegram %} target="_blank" rel="noopener"{% endif %} style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:var(--tint-a);font-size:13px;color:var(--text-color)">
-          <i data-lucide="send" style="width:15px;color:#229ed9"></i>
+        <a href="{% if user.telegram %}{% url 'telegram' %}{% else %}{% url 'tgbot:link' %}{% endif %}"{% if not user.telegram %} target="_blank" rel="noopener"{% endif %} style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:9px;background:var(--tint-a);font-size:13.5px;color:var(--text-color);text-decoration:none">
+          <i data-lucide="send" style="width:15px;color:var(--text-muted)"></i>
           {% if user.telegram %}Telegram ulangan ✓{% else %}Telegramni ulash{% endif %}
         </a>
-        <a href="{% url 'schedule' %}" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:var(--tint-a);font-size:13px;color:var(--text-color)">
-          <i data-lucide="calendar" style="width:15px;color:#ef4444"></i> Imtihon jadvali
+        <a href="{% url 'schedule' %}" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:9px;background:var(--tint-a);font-size:13.5px;color:var(--text-color);text-decoration:none">
+          <i data-lucide="calendar" style="width:15px;color:var(--text-muted)"></i> Imtihon jadvali
         </a>
       </div>
     </div>
@@ -139,8 +139,8 @@
       <div style="font-size:15px;font-weight:600;margin-bottom:14px">So'nggi natijalar</div>
       {% for r in recent_results %}
       <div class="activity-item">
-        <div style="width:36px;height:36px;border-radius:10px;background:{% if r.score >= 7.5 %}#22c55e18{% elif r.score >= 6.0 %}#eab30818{% else %}#ef444418{% endif %};display:flex;align-items:center;justify-content:center;flex-shrink:0">
-          <span style="font-size:13px;font-weight:700;color:{% if r.score >= 7.5 %}#22c55e{% elif r.score >= 6.0 %}#eab308{% else %}#ef4444{% endif %}">{{ r.score }}</span>
+        <div style="width:36px;height:36px;border-radius:10px;background:{% if r.score >= 7.5 %}color-mix(in srgb,var(--ab-green) 12%,transparent){% elif r.score >= 6.0 %}color-mix(in srgb,var(--ab-amber) 13%,transparent){% else %}color-mix(in srgb,var(--ab-red-ink) 11%,transparent){% endif %};display:flex;align-items:center;justify-content:center;flex-shrink:0">
+          <span style="font-size:13px;font-weight:700;color:{% if r.score >= 7.5 %}var(--ab-green){% elif r.score >= 6.0 %}var(--ab-amber){% else %}var(--ab-red-ink){% endif %}">{{ r.score }}</span>
         </div>
         {% include 'partials/logo.html' with o=r.exam size='sm' %}
         <div style="flex:1">

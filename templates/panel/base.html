@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="uz" data-theme="light">
+<html lang="uz" data-theme="light" data-ui="panel">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
@@ -507,9 +507,10 @@ th{position:sticky;top:0;z-index:2}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 {% block extra_css %}{% endblock %}
 <link rel="stylesheet" href="/static/icons.css?v=10">
+<link rel="stylesheet" href="/static/ab-ui.css?v=1">
 <script src="/static/top-loader.js?v=1" defer></script>
 </head>
 <body>
@@ -981,8 +982,6 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'Escape' && !cmdk.hidden) cmdkClose();
 });
 </script>
-{% include 'partials/abjon.html' with quiet=True %}
-<style>#abjon { z-index: 40; }</style>{# under the panel's own drawer and popovers #}
 {% block extra_js %}{% endblock %}
 {% include 'partials/new_year.html' %}
 </body>

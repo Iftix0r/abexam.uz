@@ -1,510 +1,245 @@
 <!DOCTYPE html>
-<html lang="uz">
+<html lang="uz" data-theme="light" data-ui="public">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>AbExam - O'zbekistondagi eng yaxshi IELTS Mock platformasi</title>
+    <script>
+        (() => {
+            let saved = null;
+            try { saved = localStorage.getItem('abexam-theme'); } catch (e) {}
+            document.documentElement.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        })();
+    </script>
     <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <meta name="color-scheme" content="light">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/icons.css?v=10">
+    <link rel="stylesheet" href="/static/ab-ui.css?v=1">
+    <script src="/static/top-loader.js?v=1" defer></script>
     <style>
-        :root {
-            color-scheme: light;
-            --bg: #f7f7f9;
-            --primary: #d32f2f;
-            --secondary: #b71c1c;
-            --text: #1c1c1e;
-            --muted: #6b6b73;
-            --glass: #ffffff;
-            --border: rgba(0, 0, 0, 0.09);
-        }
+        :root { color-scheme: light; }
+        :root[data-theme="dark"] { color-scheme: dark; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+        body { line-height: 1.6; overflow-x: hidden; }
+        a { color: inherit; text-decoration: none; }
+        .wrap { width: min(1160px, 100% - 40px); margin-inline: auto; }
+        h1, h2 { font-weight: 700; letter-spacing: -.035em; line-height: 1.08; }
+        h2 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 11px; font-weight: 600; border: 1px solid var(--ab-line-strong); background: var(--ab-surface); white-space: nowrap; transition: background .15s, border-color .15s; }
+        .btn:hover { border-color: var(--ab-muted); }
+        .btn.red { background: var(--ab-red); border-color: var(--ab-red); color: #fff; }
+        .btn.red:hover { background: var(--ab-red-dark); }
+        .btn.small { min-height: 40px; padding: 0 16px; font-size: .92rem; }
 
-        body {
-            font-family: 'Outfit', sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            overflow-x: hidden;
-            line-height: 1.6;
-        }
+        header { position: sticky; top: 0; z-index: 100; background: color-mix(in srgb, var(--ab-bg) 90%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+        .bar { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: 20px; }
+        .bar img { display: block; width: 156px; height: auto; }
+        .links { display: flex; align-items: center; gap: 28px; font-size: .95rem; font-weight: 500; }
+        .links > a:not(.btn) { color: var(--ab-muted); }
+        .links > a:not(.btn):hover { color: var(--ab-ink); }
+        .menu-btn { display: none; width: 44px; height: 44px; border: 1px solid var(--ab-line-strong); border-radius: 11px; background: var(--ab-surface); color: var(--ab-ink); cursor: pointer; place-items: center; }
+        .menu-btn svg { width: 20px; height: 20px; }
 
-        /* Navbar */
-        nav {
-            padding: 1.5rem 10%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-            backdrop-filter: blur(10px);
-            background: rgba(247, 247, 249, 0.85);
-            border-bottom: 1px solid var(--border);
-        }
+        .hero { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: 64px; align-items: center; padding-block: 72px 96px; }
+        .hero h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); }
+        .hero h1 em { font-style: normal; color: var(--ab-red-ink); }
+        .hero p { margin: 22px 0 30px; max-width: 50ch; font-size: 1.1rem; color: var(--ab-muted); }
+        .cta { display: flex; flex-wrap: wrap; gap: 12px; }
 
-        .logo {
-            font-size: 1.8rem;
-            font-weight: 800;
-            display: flex;
-            align-items: center;
-            text-decoration: none;
-            gap: 2px;
-        }
+        /* The sample report: what a student gets at the end of a test */
+        .report { background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: 20px; padding: 28px; box-shadow: var(--ab-float); }
+        .report-top { display: flex; justify-content: space-between; gap: 16px; font-size: .88rem; color: var(--ab-muted); }
+        .report-band { display: flex; align-items: baseline; gap: 10px; margin: 14px 0 16px; }
+        .report-band b { font-size: 5.4rem; line-height: .95; font-weight: 700; letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
+        .report-band span { color: var(--ab-muted); }
+        .report .ab-scale { height: 14px; }
+        .report dl { margin-top: 24px; padding-top: 8px; border-top: 1px solid var(--ab-line); }
+        .report dl div { display: grid; grid-template-columns: 88px 1fr 34px; align-items: center; gap: 14px; padding: 9px 0; font-size: .95rem; }
+        .report dd { font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
 
-        .logo-ab {
-            color: #d32f2f; /* Red from reference */
-            font-family: 'Georgia', serif;
-            font-style: italic;
-            font-weight: 900;
-            font-size: 2.2rem;
-            line-height: 1;
-        }
+        section.block { padding-block: 88px; border-top: 1px solid var(--ab-line); }
+        .skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; margin-top: 40px; }
+        .skill { display: grid; grid-template-columns: 34px 1fr; gap: 16px; padding: 26px 0; border-top: 1px solid var(--ab-line); }
+        .skill i { font-size: 24px; color: var(--ab-red-ink); margin-top: 2px; }
+        .skill h3 { font-size: 1.15rem; font-weight: 600; margin-bottom: 4px; }
+        .skill p { color: var(--ab-muted); }
 
-        .logo-exam {
-            color: var(--text);
-            text-transform: uppercase;
-            letter-spacing: -1px;
-            font-size: 1.8rem;
-            line-height: 1;
-        }
+        .tg { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center; }
+        .tg h2 span { color: #1577a8; }
+        [data-theme="dark"] .tg h2 span { color: #58b7e6; }
+        .tg p { color: var(--ab-muted); margin: 18px 0 26px; }
+        .btn.sky { background: #1577a8; border-color: #1577a8; color: #fff; gap: 10px; }
+        .btn.sky:hover { background: #106389; }
+        .btn.sky svg { width: 19px; height: 19px; fill: #fff; }
+        .tg ul { list-style: none; background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: 18px; padding: 6px 22px; }
+        .tg li { display: grid; grid-template-columns: 26px 1fr; gap: 14px; padding: 15px 0; }
+        .tg li + li { border-top: 1px solid var(--ab-line); }
+        .tg li i { font-size: 20px; color: var(--ab-muted); margin-top: 3px; }
+        .tg li b { display: block; font-weight: 600; }
+        .tg li small { color: var(--ab-muted); font-size: .92rem; }
 
-        .nav-links {
-            display: flex;
-            gap: 2.5rem;
-            align-items: center;
-        }
+        .plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 40px; align-items: stretch; }
+        .plan { display: flex; flex-direction: column; background: var(--ab-surface); border: 1px solid var(--ab-line); border-radius: 18px; padding: 28px; }
+        .plan.main { border: 2px solid var(--ab-red); padding: 27px; }
+        .plan-name { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-weight: 600; }
+        .plan-name small { padding: 3px 9px; border-radius: 6px; background: var(--ab-red-soft); color: var(--ab-red-ink); font-size: .8rem; }
+        .price { margin: 14px 0 20px; font-size: 2.3rem; font-weight: 700; letter-spacing: -.04em; line-height: 1.1; }
+        .price span { font-size: .95rem; font-weight: 500; letter-spacing: 0; color: var(--ab-muted); }
+        .plan ul { list-style: none; margin-bottom: 26px; }
+        .plan li { position: relative; padding: 7px 0 7px 26px; color: var(--ab-muted); }
+        .plan li::before { content: ''; position: absolute; left: 3px; top: 14px; width: 11px; height: 6px; border: solid var(--ab-red-ink); border-width: 0 0 2px 2px; transform: rotate(-45deg); }
+        .plan .btn { margin-top: auto; }
 
-        .nav-link {
-            text-decoration: none;
-            color: var(--muted);
-            font-weight: 500;
-            transition: color 0.3s;
-        }
+        footer { border-top: 1px solid var(--ab-line); padding: 32px 0 calc(32px + env(safe-area-inset-bottom)); color: var(--ab-muted); font-size: .92rem; }
+        footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 24px; }
+        footer a:hover { color: var(--ab-ink); }
 
-        .nav-link:hover {
-            color: var(--text);
+        @media (max-width: 900px) {
+            .hero { grid-template-columns: minmax(0, 1fr); gap: 44px; padding-block: 40px 64px; }
+            .tg, .plans { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+            .plans { gap: 14px; }
+            section.block { padding-block: 60px; }
         }
-
-        .btn {
-            padding: 0.8rem 2rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: all 0.3s ease;
-        }
-
-        .btn-primary {
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            color: white;
-            box-shadow: 0 10px 20px rgba(211, 47, 47, 0.3);
-        }
-
-        .btn-primary:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 15px 30px rgba(211, 47, 47, 0.4);
-        }
-
-        .btn-staff {
-            color: var(--primary);
-            background: rgba(211, 47, 47, 0.08);
-            border: 1px solid rgba(211, 47, 47, 0.24);
-        }
-
-        .btn-staff:hover {
-            color: white;
-            background: var(--primary);
-            transform: translateY(-3px);
-        }
-
-        /* Hero Section */
-        .hero {
-            height: 100vh;
-            display: flex;
-            align-items: center;
-            padding: 0 10%;
-            background: radial-gradient(circle at 80% 20%, rgba(211, 47, 47, 0.15), transparent 40%),
-                        radial-gradient(circle at 10% 80%, rgba(183, 28, 28, 0.1), transparent 40%);
-        }
-
-        .hero-content {
-            max-width: 650px;
-        }
-
-        .hero-badge {
-            display: inline-block;
-            padding: 0.5rem 1.2rem;
-            background: var(--glass);
-            border: 1px solid var(--border);
-            border-radius: 50px;
-            color: var(--secondary);
-            font-size: 0.9rem;
-            font-weight: 600;
-            margin-bottom: 1.5rem;
-        }
-
-        .hero h1 {
-            font-size: 4.5rem;
-            line-height: 1.1;
-            margin-bottom: 1.5rem;
-            font-weight: 800;
-        }
-
-        .hero p {
-            font-size: 1.2rem;
-            color: var(--muted);
-            margin-bottom: 2.5rem;
-        }
-
-        /* Features */
-        .features {
-            padding: 100px 10%;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
-
-        .feature-card {
-            background: var(--glass);
-            border: 1px solid var(--border);
-            padding: 3rem 2rem;
-            border-radius: 30px;
-            transition: all 0.3s ease;
-        }
-
-        .feature-card:hover {
-            border-color: var(--primary);
-            background: rgba(211, 47, 47, 0.05);
-            transform: translateY(-10px);
-        }
-
-        .feature-icon {
-            font-size: 2.5rem;
-            margin-bottom: 1.5rem;
-            display: block;
-        }
-
-        .feature-card h3 {
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .feature-card p {
-            color: var(--muted);
-        }
-
-        footer {
-            padding: 50px 10%;
-            text-align: center;
-            border-top: 1px solid var(--border);
-            color: var(--muted);
-            font-size: 0.9rem;
-        }
-
-        /* Telegram bot */
-        .tg-promo { padding: 0 10% 40px; }
-        .tg-promo-box { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 2.5rem; align-items: center; background: linear-gradient(135deg, rgba(34, 158, 217, 0.14), rgba(34, 158, 217, 0.03)); border: 1px solid rgba(34, 158, 217, 0.3); border-radius: 30px; padding: 3rem; }
-        .tg-promo h2 { font-size: 2.2rem; font-weight: 800; line-height: 1.2; margin-bottom: 1rem; }
-        .tg-promo h2 span { color: #229ed9; }
-        .tg-promo p { color: var(--muted); font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.5rem; }
-        .tg-promo-btns { display: flex; gap: 0.8rem; flex-wrap: wrap; }
-        .tg-promo-btn { display: inline-flex; align-items: center; gap: 0.6rem; background: #229ed9; color: #fff; text-decoration: none; font-weight: 700; padding: 0.95rem 1.8rem; border-radius: 50px; }
-        .tg-promo-btn:hover { background: #1b8bc2; }
-        .tg-promo-btn svg { width: 20px; height: 20px; fill: #fff; }
-        .tg-promo-more { display: inline-flex; align-items: center; color: var(--text); text-decoration: none; font-weight: 600; padding: 0.95rem 1.4rem; border-radius: 50px; border: 1px solid var(--border); background: var(--glass); }
-        .tg-promo-list { list-style: none; display: grid; gap: 0.75rem; }
-        .tg-promo-list li { display: flex; gap: 0.9rem; align-items: flex-start; background: var(--glass); border: 1px solid var(--border); border-radius: 18px; padding: 1rem 1.2rem; }
-        .tg-promo-list li b { display: block; }
-        .tg-promo-list li small { color: var(--muted); font-size: 0.9rem; }
-        .tg-promo-list .ic { font-size: 1.6rem; line-height: 1; }
         @media (max-width: 768px) {
-            .tg-promo { padding: 0 5% 30px; }
-            .tg-promo-box { grid-template-columns: 1fr; padding: 2rem 1.4rem; gap: 1.5rem; }
-            .tg-promo h2 { font-size: 1.8rem; }
+            .menu-btn { display: grid; }
+            .links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 20px 20px; background: var(--ab-bg); border-bottom: 1px solid var(--ab-line); font-size: 1.05rem; }
+            .links.open { display: flex; }
+            .links > a:not(.btn) { padding: 13px 0; border-bottom: 1px solid var(--ab-line); color: var(--ab-ink); }
+            .links .btn { margin-top: 14px; min-height: 48px; }
+            .skills { grid-template-columns: minmax(0, 1fr); }
         }
-
-        /* Pricing Section */
-        .pricing {
-            padding: 100px 10%;
-            text-align: center;
-        }
-
-        .section-title {
-            font-size: 2.5rem;
-            margin-bottom: 3rem;
-            font-weight: 800;
-            background: linear-gradient(135deg, var(--text), #4a4a52);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .pricing-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            align-items: flex-start;
-        }
-
-        .pricing-card {
-            background: var(--glass);
-            border: 1px solid var(--border);
-            padding: 3rem 2rem;
-            border-radius: 30px;
-            position: relative;
-            transition: all 0.3s ease;
-            text-align: left;
-        }
-
-        .pricing-card.popular {
-            border-color: var(--primary);
-            background: rgba(211, 47, 47, 0.08);
-            transform: scale(1.05);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
-        }
-
-        .popular-badge {
-            position: absolute;
-            top: -15px;
-            right: 30px;
-            background: var(--primary);
-            color: white;
-            padding: 5px 15px;
-            border-radius: 20px;
-            font-size: 0.8rem;
-            font-weight: 700;
-            text-transform: uppercase;
-        }
-
-        .plan-name {
-            font-size: 1.2rem;
-            font-weight: 600;
-            color: var(--muted);
-            margin-bottom: 0.5rem;
-        }
-
-        .plan-price {
-            font-size: 2.5rem;
-            font-weight: 800;
-            margin-bottom: 2rem;
-        }
-
-        .plan-price span {
-            font-size: 1rem;
-            color: var(--muted);
-            font-weight: 400;
-        }
-
-        .plan-features {
-            list-style: none;
-            margin-bottom: 2.5rem;
-        }
-
-        .plan-features li {
-            margin-bottom: 1rem;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            font-size: 0.95rem;
-            color: #3a3a40;
-        }
-
-        .plan-features li::before {
-            content: '✓';
-            color: var(--secondary);
-            font-weight: 800;
-        }
-
-        .pricing-card:hover {
-            border-color: var(--secondary);
-        }
-
-        @media (max-width: 768px) {
-            .pricing-card.popular { transform: none; margin: 20px 0; }
-            .hero h1 { font-size: 3rem; }
-            .nav-links { display: none; }
-            .features { padding: 60px 5%; }
-            .pricing { padding: 60px 5%; }
-            .mobile-menu-btn { display: flex !important; }
-            .hero h1 { font-size: 2.5rem; }
-            .mobile-nav {
-                display: none;
-                position: fixed;
-                inset: 0;
-                background: rgba(255,255,255,0.98);
-                z-index: 999;
-                flex-direction: column;
-                align-items: center;
-                justify-content: center;
-                gap: 2rem;
-            }
-            .mobile-nav.open { display: flex; }
-            .mobile-nav a { font-size: 1.5rem; color: white; text-decoration: none; }
+        @media (max-width: 480px) {
+            .cta .btn { flex: 1; }
+            .report { padding: 22px; }
+            .report-band b { font-size: 4.4rem; }
         }
     </style>
-<link rel="stylesheet" href="/static/icons.css?v=10">
-<script src="/static/top-loader.js?v=1" defer></script>
 </head>
 <body>
-    <nav>
-        <a href="/" class="logo">
-            <img src="/static/abexam-pixel.svg?v=1" alt="AbExam" style="display:block;width:180px;height:auto">
-        </a>
-        <div class="nav-links">
-            <a href="#features" class="nav-link">Imtihonlar</a>
-            <a href="#pricing" class="nav-link">Narxlar</a>
-            {% if tg_bot_url %}<a href="{% url 'telegram' %}" class="nav-link">Telegram bot</a>{% endif %}
-            {% if user.is_authenticated %}
-                {% if user.is_staff %}
-                    <a href="{% url 'staff:dashboard' %}" class="btn btn-staff">Staff panel</a>
+    <header>
+        <div class="wrap bar">
+            <a href="/" aria-label="AbExam bosh sahifa"><img src="/static/abexam-pixel.svg?v=1" alt="AbExam"></a>
+            <nav class="links" id="menu" aria-label="Asosiy menyu">
+                <a href="#features">Imtihonlar</a>
+                <a href="#pricing">Narxlar</a>
+                {% if tg_bot_url %}<a href="{% url 'telegram' %}">Telegram bot</a>{% endif %}
+                {% if user.is_authenticated %}
+                    {% if user.is_staff %}<a href="{% url 'staff:dashboard' %}">Staff panel</a>{% endif %}
+                    <a href="{% url 'dashboard' %}" class="btn red small">Kabinet</a>
+                {% else %}
+                    <a href="/login/">Kirish</a>
+                    <a href="/register/" class="btn red small">Ro'yxatdan o'tish</a>
                 {% endif %}
-                <a href="{% url 'dashboard' %}" class="btn btn-primary">Kabinet</a>
-            {% else %}
-                <a href="/login/" class="nav-link">Kirish</a>
-                <a href="/register/" class="btn btn-primary">Ro'yxatdan o'tish</a>
-            {% endif %}
+            </nav>
+            <button class="menu-btn" id="menuBtn" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
         </div>
-        <button class="mobile-menu-btn" id="mobileMenuBtn" style="display: none; background: none; border: none; color: white; cursor: pointer; flex-direction: column; gap: 5px; padding: 4px;">
-            <span style="width: 24px; height: 2px; background: white; display: block;"></span>
-            <span style="width: 24px; height: 2px; background: white; display: block;"></span>
-            <span style="width: 24px; height: 2px; background: white; display: block;"></span>
-        </button>
-    </nav>
+    </header>
 
-    <div class="mobile-nav" id="mobileNav">
-        <button onclick="closeMobileMenu()" style="position: absolute; top: 2rem; right: 2rem; background: none; border: none; color: white; font-size: 2rem; cursor: pointer;">✕</button>
-        <a href="#features" onclick="closeMobileMenu()">Imtihonlar</a>
-        <a href="#" onclick="closeMobileMenu()">Narxlar</a>
-        {% if tg_bot_url %}<a href="{% url 'telegram' %}" onclick="closeMobileMenu()">Telegram bot</a>{% endif %}
-        {% if user.is_authenticated %}
-            {% if user.is_staff %}
-                <a href="{% url 'staff:dashboard' %}" onclick="closeMobileMenu()" style="color: var(--primary); font-weight: 700;">Staff panel</a>
-            {% endif %}
-            <a href="{% url 'dashboard' %}">Kabinet</a>
-        {% else %}
-            <a href="/login/">Kirish</a>
-            <a href="/register/" style="background: linear-gradient(135deg, var(--primary), var(--secondary)); padding: 0.8rem 2rem; border-radius: 50px;">Ro'yxatdan o'tish</a>
-        {% endif %}
-    </div>
-
-    <section class="hero">
-        <div class="hero-content">
-            <span class="hero-badge">AI-Powered IELTS Mock Testing</span>
-            <h1>IELTS topshirishga tayyormisiz?</h1>
-            <p>Haqiqiy imtihon muhitini his qiling, xatolaringizni tahlil qiling va kutilgan natijaga erishing. O'zbekistondagi eng innovatsion IELTS mock platformasi.</p>
-            <div style="display: flex; gap: 1rem;">
-                <a href="{% url 'dashboard' %}" class="btn btn-primary">Hozir boshlash</a>
-                <a href="#" class="btn" style="border: 1px solid var(--border); background: var(--glass); color: var(--text);">Ko'proq ma'lumot</a>
-            </div>
-        </div>
-    </section>
-
-    <section class="features" id="features">
-        <div class="feature-card">
-            <span class="feature-icon"><i class=lc-headphones></i></span>
-            <h3>Listening</h3>
-            <p>Yuqori sifatli audio materiallar va haqiqiy imtihon formatidagi savollar to'plami.</p>
-        </div>
-        <div class="feature-card">
-            <span class="feature-icon"><i class=lc-book-open></i></span>
-            <h3>Reading</h3>
-            <p>Akademik va Umumiy (General) IELTS uchun murakkab matnlar va tahliliy yondashuv.</p>
-        </div>
-        <div class="feature-card">
-            <span class="feature-icon"><i class=lc-pen-line></i></span>
-            <h3>Writing</h3>
-            <p>Insholaringizni AI va mutaxassislar yordamida tekshirtiring va band-score oling.</p>
-        </div>
-        <div class="feature-card">
-            <span class="feature-icon"><i class=lc-speech></i></span>
-            <h3>Speaking</h3>
-            <p>AI bilan intervyu mashqi qiling, Part 1-2-3 formatida tayyorlaning va feedback oling.</p>
-        </div>
-    </section>
-
-    {% if tg_bot_url %}
-    <section class="tg-promo" id="telegram">
-        <div class="tg-promo-box">
+    <main>
+        <div class="wrap hero">
             <div>
-                <h2>Natijangiz <span>Telegramga</span> keladi</h2>
-                <p>@{{ tg_bot_username }} botimizda imtihon natijangiz chiqishi bilan xabar olasiz, natija varaqasini PDF qilib yuklab olasiz va imtihon kuniga navbatga yozilasiz. Bot bepul.</p>
-                <div class="tg-promo-btns">
-                    <a class="tg-promo-btn" href="{{ tg_bot_url }}" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.8 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.3-4.7 8.6-7.8c.4-.3-.1-.5-.6-.2L6.9 13 2.4 11.6c-1-.3-1-1 .2-1.5L20.6 3.2c.8-.3 1.6.2 1.3 1.1z"/></svg>
-                        Botni ochish
-                    </a>
-                    <a class="tg-promo-more" href="{% url 'telegram' %}">Qanday ishlaydi?</a>
+                <h1>IELTS topshirishga <em>tayyormisiz?</em></h1>
+                <p>Haqiqiy imtihon muhitini his qiling, xatolaringizni tahlil qiling va kutilgan natijaga erishing. O'zbekistondagi eng innovatsion IELTS mock platformasi.</p>
+                <div class="cta">
+                    <a href="{% url 'dashboard' %}" class="btn red">Hozir boshlash</a>
+                    <a href="#features" class="btn">Ko'proq ma'lumot</a>
                 </div>
             </div>
-            <ul class="tg-promo-list">
-                <li><span class="ic"><i class=lc-bell></i></span><div><b>Natija avtomatik keladi</b><small>Writing tekshirilgach ham darhol xabar</small></div></li>
-                <li><span class="ic"><i class=lc-file-text></i></span><div><b>PDF natija varaqasi</b><small>Ota-ona yoki o'qituvchiga yuborish oson</small></div></li>
-                <li><span class="ic"><i class=lc-calendar-days></i></span><div><b>Imtihonga navbat</b><small>Bo'sh kunni tanlang — bir daqiqada yoziling</small></div></li>
-                <li><span class="ic"><i class=lc-alarm-clock></i></span><div><b>Eslatma</b><small>Imtihondan bir kun oldin</small></div></li>
-            </ul>
-        </div>
-    </section>
-    {% endif %}
-
-    <section class="pricing" id="pricing">
-        <h2 class="section-title">O'zingizga mos tarifni tanlang</h2>
-        <div class="pricing-grid">
-            <!-- Free Plan -->
-            <div class="pricing-card">
-                <div class="plan-name">Free Plan</div>
-                <div class="plan-price">0 <span>SO'M</span></div>
-                <ul class="plan-features">
-                    <li>Savollar bilan tanishish</li>
-                    <li>Cheklangan mock testlar</li>
-                    <li>Bepul amaliyot materiallari</li>
-                </ul>
-                <a href="/register/" class="btn" style="border: 1px solid var(--border); display: block; text-align: center;">Boshlash</a>
-            </div>
-
-            <!-- Pro Practice -->
-            <div class="pricing-card popular">
-                <div class="popular-badge">Tavsiya etiladi</div>
-                <div class="plan-name">Pro Practice</div>
-                <div class="plan-price">99,000 <span>SO'M / oy</span></div>
-                <ul class="plan-features">
-                    <li>Cheksiz AI mock testlar</li>
-                    <li>AI orqali Writing/Speaking tahlili</li>
-                    <li>Haqiqiy inson ovozidagi Listening</li>
-                    <li>Shaxsiy o'qituvchi yordami</li>
-                </ul>
-                <a href="/register/" class="btn btn-primary" style="display: block; text-align: center;">Hozir sotib olish</a>
-            </div>
-
-            <!-- Full Mock -->
-            <div class="pricing-card">
-                <div class="plan-name">Full Mock</div>
-                <div class="plan-price">249,000 <span>SO'M / test</span></div>
-                <ul class="plan-features">
-                    <li>Haqiqiy examiner tekshiruvi</li>
-                    <li>10 ta to'liq mock test to'plami</li>
-                    <li>Ekspertdan batafsil feedback</li>
-                    <li>Professional darajadagi testlar</li>
-                </ul>
-                <a href="/register/" class="btn" style="border: 1px solid var(--border); display: block; text-align: center;">Tanlash</a>
+            <div class="report" aria-label="Namuna natija">
+                <div class="report-top"><span>IELTS Full Mock Test</span><span>Namuna natija</span></div>
+                <div class="report-band"><b>7.0</b><span>umumiy band</span></div>
+                <span class="ab-scale" style="--v:7"></span>
+                <div class="ab-scale-nums" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></div>
+                <dl>
+                    <div><dt>Listening</dt><span class="ab-scale thin ink" style="--v:7.5"></span><dd>7.5</dd></div>
+                    <div><dt>Reading</dt><span class="ab-scale thin ink" style="--v:7"></span><dd>7.0</dd></div>
+                    <div><dt>Writing</dt><span class="ab-scale thin ink" style="--v:6.5"></span><dd>6.5</dd></div>
+                    <div><dt>Speaking</dt><span class="ab-scale thin ink" style="--v:7"></span><dd>7.0</dd></div>
+                </dl>
             </div>
         </div>
-    </section>
+
+        <section class="block" id="features">
+            <div class="wrap">
+                <h2>To'rtta bo'lim, bitta platforma</h2>
+                <div class="skills">
+                    <div class="skill"><i class="lc-headphones"></i><div><h3>Listening</h3><p>Yuqori sifatli audio materiallar va haqiqiy imtihon formatidagi savollar to'plami.</p></div></div>
+                    <div class="skill"><i class="lc-book-open"></i><div><h3>Reading</h3><p>Akademik va Umumiy (General) IELTS uchun murakkab matnlar va tahliliy yondashuv.</p></div></div>
+                    <div class="skill"><i class="lc-pen-line"></i><div><h3>Writing</h3><p>Insholaringizni AI va mutaxassislar yordamida tekshirtiring va band-score oling.</p></div></div>
+                    <div class="skill"><i class="lc-speech"></i><div><h3>Speaking</h3><p>AI bilan intervyu mashqi qiling, Part 1-2-3 formatida tayyorlaning va feedback oling.</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        {% if tg_bot_url %}
+        <section class="block" id="telegram">
+            <div class="wrap tg">
+                <div>
+                    <h2>Natijangiz <span>Telegramga</span> keladi</h2>
+                    <p>@{{ tg_bot_username }} botimizda imtihon natijangiz chiqishi bilan xabar olasiz, natija varaqasini PDF qilib yuklab olasiz va imtihon kuniga navbatga yozilasiz. Bot bepul.</p>
+                    <div class="cta">
+                        <a class="btn sky" href="{{ tg_bot_url }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.8 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.3-4.7 8.6-7.8c.4-.3-.1-.5-.6-.2L6.9 13 2.4 11.6c-1-.3-1-1 .2-1.5L20.6 3.2c.8-.3 1.6.2 1.3 1.1z"/></svg> Botni ochish</a>
+                        <a class="btn" href="{% url 'telegram' %}">Qanday ishlaydi?</a>
+                    </div>
+                </div>
+                <ul>
+                    <li><i class="lc-bell"></i><div><b>Natija avtomatik keladi</b><small>Writing tekshirilgach ham darhol xabar</small></div></li>
+                    <li><i class="lc-file-text"></i><div><b>PDF natija varaqasi</b><small>Ota-ona yoki o'qituvchiga yuborish oson</small></div></li>
+                    <li><i class="lc-calendar-days"></i><div><b>Imtihonga navbat</b><small>Bo'sh kunni tanlang — bir daqiqada yoziling</small></div></li>
+                    <li><i class="lc-alarm-clock"></i><div><b>Eslatma</b><small>Imtihondan bir kun oldin</small></div></li>
+                </ul>
+            </div>
+        </section>
+        {% endif %}
+
+        <section class="block" id="pricing">
+            <div class="wrap">
+                <h2>O'zingizga mos tarifni tanlang</h2>
+                <div class="plans">
+                    <div class="plan">
+                        <div class="plan-name">Free Plan</div>
+                        <div class="price">0 <span>so'm</span></div>
+                        <ul><li>Savollar bilan tanishish</li><li>Cheklangan mock testlar</li><li>Bepul amaliyot materiallari</li></ul>
+                        <a href="/register/" class="btn">Boshlash</a>
+                    </div>
+                    <div class="plan main">
+                        <div class="plan-name">Pro Practice <small>Tavsiya etiladi</small></div>
+                        <div class="price">99 000 <span>so'm / oy</span></div>
+                        <ul><li>Cheksiz AI mock testlar</li><li>AI orqali Writing/Speaking tahlili</li><li>Haqiqiy inson ovozidagi Listening</li><li>Shaxsiy o'qituvchi yordami</li></ul>
+                        <a href="/register/" class="btn red">Hozir sotib olish</a>
+                    </div>
+                    <div class="plan">
+                        <div class="plan-name">Full Mock</div>
+                        <div class="price">249 000 <span>so'm / test</span></div>
+                        <ul><li>Haqiqiy examiner tekshiruvi</li><li>10 ta to'liq mock test to'plami</li><li>Ekspertdan batafsil feedback</li><li>Professional darajadagi testlar</li></ul>
+                        <a href="/register/" class="btn">Tanlash</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer>
-        <p>&copy; 2026 AbExam.uz - Barcha huquqlar himoyalangan.</p>
+        <div class="wrap">
+            <span>&copy; {% now "Y" %} AbExam.uz. Barcha huquqlar himoyalangan.</span>
+            <a href="{% url 'privacy' %}">Maxfiylik siyosati</a>
+        </div>
     </footer>
 
     <script>
-        document.getElementById('mobileMenuBtn').addEventListener('click', () => {
-            document.getElementById('mobileNav').classList.add('open');
-        });
-        function closeMobileMenu() {
-            document.getElementById('mobileNav').classList.remove('open');
-        }
+        (() => {
+            const btn = document.getElementById('menuBtn'), menu = document.getElementById('menu');
+            const set = open => { menu.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); };
+            btn.addEventListener('click', () => set(!menu.classList.contains('open')));
+            menu.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
+            document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+        })();
     </script>
     {% include 'partials/new_year.html' %}
 </body>

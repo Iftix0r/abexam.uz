@@ -164,7 +164,7 @@
   <!-- Sidebar -->
   <div style="display:flex;flex-direction:column;gap:16px">
     <div class="card">
-      <div style="font-size:12px;font-weight:600;color:var(--muted);margin-bottom:14px;text-transform:uppercase;letter-spacing:.06em">Ma'lumotlar</div>
+      <div style="font-size:12px;font-weight:600;color:var(--muted);margin-bottom:14px;">Ma'lumotlar</div>
       <div style="display:flex;flex-direction:column;gap:10px;font-size:13px">
         <div style="display:flex;justify-content:space-between"><span style="color:var(--muted)">Narxi</span><span style="color:var(--green);font-weight:600">{% if exam.price == 0 %}Bepul{% else %}{{ exam.price|som }} so'm{% endif %}</span></div>
         <div style="display:flex;justify-content:space-between"><span style="color:var(--muted)">Davomiyligi</span><span>{{ exam.duration_minutes }} daqiqa</span></div>
@@ -179,7 +179,7 @@
     </div>
 
     <div class="card" style="border-color:{% if health %}rgba(239,68,68,.28){% else %}rgba(34,197,94,.28){% endif %}">
-      <div style="font-size:12px;font-weight:700;margin-bottom:10px;text-transform:uppercase;letter-spacing:.06em;color:{% if health %}var(--red){% else %}var(--green){% endif %}">
+      <div style="font-size:12px;font-weight:700;margin-bottom:10px;color:{% if health %}var(--red){% else %}var(--green){% endif %}">
         <i class="{% if health %}lc-triangle-alert{% else %}lc-circle-check{% endif %}"></i>&nbsp;Test tayyorligi
       </div>
       {% if health %}
@@ -197,7 +197,7 @@
 
     {% if exam.is_ai_generated %}
     <div class="card" style="border-color:rgba(99,102,241,.2)">
-      <div style="font-size:12px;font-weight:700;color:#a5b4fc;margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em"><i class=lc-bot></i>&nbsp;AI Ma'lumotlari</div>
+      <div style="font-size:12px;font-weight:700;color:#a5b4fc;margin-bottom:12px;"><i class=lc-bot></i>&nbsp;AI Ma'lumotlari</div>
       {% if exam.ai_metadata %}
       <div style="display:flex;flex-direction:column;gap:8px;font-size:12px">
         <div><span style="color:var(--muted)">Variant:</span> <strong>{{ exam.ai_metadata.variant|title }}</strong></div>

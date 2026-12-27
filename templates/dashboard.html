@@ -41,37 +41,26 @@
     /* The Telegram card carries its own margin; .dash already spaces its children. */
     .dash > .tgd { margin: 0; }
 
-    /* ── Hero ── */
+    /* ── Next step + last band ── */
     .dash-hero {
         display: grid;
-        grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-        gap: 28px;
-        padding: 32px;
-        border-radius: 20px;
-        /* Always dark, the page's one focal point: these tokens recolour everything inside. */
-        --text-color: #fff;
-        --text-muted: rgba(255, 255, 255, 0.72);
-        --border-color: rgba(255, 255, 255, 0.12);
-        --tint-a: rgba(255, 255, 255, 0.08);
-        --tint-b: rgba(255, 255, 255, 0.14);
-        --bg-color: rgba(255, 255, 255, 0.06);
-        color: var(--text-color);
-        background:
-            radial-gradient(90% 130% at 100% 0%, rgba(211, 47, 47, 0.30), transparent 62%),
-            #171717;
-        box-shadow: none;
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 18px;
+        overflow: hidden;
     }
+    .dash-hero > * { padding: 32px; min-width: 0; }
     .dash-hello { font-size: 14px; color: var(--text-muted); margin-bottom: 8px; }
     .dash-hero h1 {
         font-size: clamp(1.6rem, 3.4vw, 2.2rem);
         font-weight: 600;
-        letter-spacing: -0.03em;
-        line-height: 1.15;
+        letter-spacing: -0.035em;
+        line-height: 1.12;
         margin-bottom: 10px;
         text-wrap: balance;
     }
-    .dash-hero h1 span { color: #ff6b6b; white-space: nowrap; }
-    .dash-hero .dash-more { color: #fff; }
+    .dash-hero h1 span { color: var(--ab-red-ink); }
     .dash-lead { font-size: 14px; color: var(--text-muted); line-height: 1.6; max-width: 46ch; text-wrap: pretty; }
     .dash-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
     .dash-btn {
@@ -88,52 +77,32 @@
     .dash-pending {
         display: inline-flex; align-items: center; gap: 8px;
         margin-top: 16px; padding: 8px 12px; border-radius: 10px;
-        background: rgba(245, 158, 11, 0.16); color: #fcd34d;
+        background: color-mix(in srgb, var(--ab-amber) 13%, transparent); color: var(--ab-amber);
         font-size: 12.5px; font-weight: 500;
     }
 
-    /* Score ring */
-    .dash-score {
-        display: flex; align-items: center; gap: 20px;
-        background: var(--bg-color);
-        border: 1px solid var(--border-color);
-        border-radius: 16px;
-        padding: 20px;
-        align-self: center;
-    }
-    .dash-ring { position: relative; width: 112px; height: 112px; flex-shrink: 0; }
-    .dash-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
-    .dash-ring .track { stroke: var(--tint-b); }
-    .dash-ring .value { stroke: #ef5350; stroke-linecap: round; transition: stroke-dashoffset 0.8s ease-out; }
-    .dash-ring-label {
-        position: absolute; inset: 0;
-        display: flex; flex-direction: column; align-items: center; justify-content: center;
-    }
-    .dash-ring-label strong { font-size: 30px; font-weight: 700; letter-spacing: -0.02em; line-height: 1; }
-    .dash-ring-label small { font-size: 11px; color: var(--text-muted); margin-top: 4px; }
-    .dash-score-meta { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
-    .dash-score-meta .title { font-size: 12px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
-    .dash-score-meta .exam { font-size: 14px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    /* Last band, on the nine-step scale */
+    .dash-score { border-left: 1px solid var(--border-color); background: var(--ab-soft); display: flex; flex-direction: column; justify-content: center; }
+    .dash-score .title { font-size: 13px; color: var(--text-muted); }
+    .dash-score .exam { font-size: 14px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .dash-score-num { display: flex; align-items: center; gap: 14px; margin: 10px 0 14px; }
+    .dash-score-num strong { font-size: 64px; font-weight: 700; letter-spacing: -0.05em; line-height: 1; }
+    .dash-score .dash-more { font-size: 13px; margin-top: 14px; align-self: flex-start; }
     .dash-delta {
-        align-self: flex-start;
         display: inline-flex; align-items: center; gap: 4px;
-        padding: 3px 8px; border-radius: 999px;
+        padding: 4px 9px; border-radius: 6px;
         font-size: 12px; font-weight: 600;
     }
-    .dash-delta.up { background: rgba(74, 222, 128, 0.16); color: #86efac; }
-    .dash-delta.down { background: rgba(255, 107, 107, 0.18); color: #fca5a5; }
+    .dash-delta.up { background: color-mix(in srgb, var(--ab-green) 14%, transparent); color: var(--ab-green); }
+    .dash-delta.down { background: color-mix(in srgb, var(--ab-red-ink) 12%, transparent); color: var(--ab-red-ink); }
     .dash-delta.flat { background: var(--tint-b); color: var(--text-muted); }
 
     /* Getting started (no results yet) */
-    .dash-steps { list-style: none; display: flex; flex-direction: column; gap: 12px; align-self: center; }
-    .dash-steps li {
-        display: flex; gap: 12px; align-items: flex-start;
-        background: var(--bg-color); border: 1px solid var(--border-color);
-        border-radius: 14px; padding: 14px;
-    }
+    .dash-steps { list-style: none; display: flex; flex-direction: column; justify-content: center; gap: 18px; border-left: 1px solid var(--border-color); background: var(--ab-soft); }
+    .dash-steps li { display: flex; gap: 14px; align-items: flex-start; }
     .dash-steps .num {
         width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
-        background: rgba(211, 47, 47, 0.18); color: #ff8a8a;
+        background: var(--ab-ink); color: var(--ab-surface);
         display: flex; align-items: center; justify-content: center;
         font-size: 13px; font-weight: 700;
     }
@@ -167,30 +136,9 @@
     .dash-stat-value { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
     .dash-stat-value small { font-size: 12px; font-weight: 500; color: var(--text-muted); letter-spacing: 0; }
 
-    .dash-focus {
-        display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 16px;
-        padding: 18px 20px; border: 1px solid color-mix(in srgb, var(--primary-color) 18%, var(--border-color));
-        border-radius: 14px; background: var(--card-bg);
-        box-shadow: none;
-    }
-    .dash-focus-icon {
-        width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center;
-        color: var(--primary-color); background: color-mix(in srgb, var(--primary-color) 11%, transparent);
-    }
-    .dash-focus-copy { min-width: 0; }
-    .dash-focus-copy small { display: block; color: var(--primary-color); font-size: 11px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; margin-bottom: 3px; }
-    .dash-focus-copy b { font-size: 14px; font-weight: 650; }
-    .dash-focus-copy p { color: var(--text-muted); font-size: 12.5px; line-height: 1.5; margin-top: 3px; }
-    .dash-focus-score { min-width: 62px; text-align: center; padding: 8px 10px; border-radius: 12px; background: var(--card-bg); border: 1px solid var(--border-color); }
-    .dash-focus-score strong { display: block; font-size: 20px; line-height: 1.1; }
-    .dash-focus-score span { color: var(--text-muted); font-size: 10px; }
-
-    .tone-red    { background: rgba(211, 47, 47, 0.1);  color: #d32f2f; }
-    .tone-green  { background: rgba(46, 125, 50, 0.1);  color: #2e7d32; }
-    .tone-blue   { background: rgba(21, 101, 192, 0.1); color: #1565c0; }
-    .tone-amber  { background: rgba(245, 158, 11, 0.14); color: #b45309; }
-    .tone-violet { background: rgba(99, 102, 241, 0.12); color: #4f46e5; }
-    .tone-sky    { background: rgba(14, 165, 233, 0.12); color: #0284c7; }
+    .tone-red   { background: color-mix(in srgb, var(--ab-red-ink) 11%, transparent); color: var(--ab-red-ink); }
+    .tone-green { background: color-mix(in srgb, var(--ab-green) 12%, transparent); color: var(--ab-green); }
+    .tone-amber { background: color-mix(in srgb, var(--ab-amber) 13%, transparent); color: var(--ab-amber); }
 
     /* ── Charts + sections ── */
     .dash-grid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 20px; }
@@ -208,8 +156,6 @@
     .dash-bar-row { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 6px; }
     .dash-bar-row span { color: var(--text-muted); }
     .dash-bar-row strong { font-weight: 600; }
-    .dash-bar { height: 8px; background: var(--tint-b); border-radius: 999px; overflow: hidden; }
-    .dash-bar div { height: 100%; border-radius: 999px; }
     .dash-bars-note { font-size: 12px; color: var(--text-muted); margin-top: 18px; line-height: 1.5; }
 
     /* Recent results */
@@ -231,49 +177,23 @@
         font-size: 15px; font-weight: 700;
     }
 
-    /* ── Quick links ── */
-    .dash-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
-    .dash-link {
-        display: flex; align-items: center; gap: 14px;
-        background: var(--card-bg); border: 1px solid var(--border-color);
-        border-radius: 14px; padding: 16px; box-shadow: none;
-        text-decoration: none; color: var(--text-color);
-        transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
-        min-width: 0;
-    }
-    .dash-link:hover { border-color: var(--border-color); background: var(--tint-a); transform: none; box-shadow: none; }
-    .dash-link .dash-stat-icon { width: 42px; height: 42px; }
-    .dash-link .txt { min-width: 0; flex: 1; }
-    .dash-link b { display: block; font-size: 14px; font-weight: 600; margin-bottom: 2px; }
-    .dash-link span { display: block; font-size: 12px; color: var(--text-muted); line-height: 1.4; }
-    .dash-link .chev { color: var(--text-muted); flex-shrink: 0; transition: transform 0.2s; }
-    .dash-link:hover .chev { transform: translateX(3px); color: var(--primary-color); }
-
-    .dash-section-title { font-size: 13px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: -6px; }
-
     @media (max-width: 1100px) {
         .dash-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-        .dash-hero { grid-template-columns: minmax(0, 1fr); }
     }
     @media (max-width: 900px) {
         .dash-grid { grid-template-columns: minmax(0, 1fr); }
-        .dash-hero { padding: 22px; }
+        .dash-hero { grid-template-columns: minmax(0, 1fr); }
+        .dash-hero > * { padding: 24px; }
+        .dash-score, .dash-steps { border-left: 0; border-top: 1px solid var(--border-color); }
     }
     @media (max-width: 560px) {
         .page-container { padding: 1.25rem 1rem; }
         .dash { gap: 16px; }
-        .dash-hero { padding: 18px; border-radius: 18px; }
+        .dash-hero > * { padding: 20px; }
         .dash-actions .dash-btn { flex: 1; justify-content: center; padding: 11px 12px; font-size: 13.5px; white-space: nowrap; }
-        .dash-score { padding: 16px; gap: 16px; }
-        .dash-ring { width: 92px; height: 92px; }
-        .dash-ring-label strong { font-size: 24px; }
         .dash-stat { gap: 10px; padding: 13px 12px; }
         .dash-stat-icon { width: 36px; height: 36px; border-radius: 10px; }
         .dash-stat-value { font-size: 20px; }
-        .dash-focus { grid-template-columns: auto minmax(0, 1fr); padding: 15px; gap: 12px; }
-        .dash-focus-score { grid-column: 2; justify-self: start; display: flex; align-items: baseline; gap: 4px; padding: 5px 9px; }
-        .dash-focus-score strong { font-size: 16px; }
-        .dash-links { grid-template-columns: minmax(0, 1fr); gap: 10px; }
         .dash-panel { padding: 16px; }
         .dash-chart { height: 200px; }
     }
@@ -293,8 +213,13 @@
         <div>
             <p class="dash-hello">Salom, {{ user.first_name|default:user.username }} <i class=lc-hand></i></p>
             {% if stats.total_tests %}
+            {% if focus_section %}
+            <h1>Keyingi qadam: <span>{{ focus_section.label }}</span> bo'limini kuchaytiring</h1>
+            <p class="dash-lead">O'rtacha {{ focus_section.value|floatformat:1 }} band, bo'limlar ichida eng pasti. {{ focus_section.advice }}</p>
+            {% else %}
             <h1>Davom etamizmi? <span>Keyingi bandga</span> bir qadam.</h1>
             <p class="dash-lead">Yangi mock test topshiring yoki oldingi natijalaringizni tahlil qilib, zaif bo'limlarni mustahkamlang.</p>
+            {% endif %}
             {% else %}
             <h1>IELTS tayyorgarligini <span>bugun</span> boshlang.</h1>
             <p class="dash-lead">To'liq mock imtihon topshiring — Listening, Reading va Writing bo'yicha band ballingizni darhol bilib oling.</p>
@@ -326,20 +251,10 @@
         {% if recent_results %}
         {% with last=recent_results.0 %}
         <div class="dash-score">
-            <div class="dash-ring">
-                <svg viewBox="0 0 120 120" aria-hidden="true">
-                    <circle class="track" cx="60" cy="60" r="52" fill="none" stroke-width="10"></circle>
-                    <circle class="value" id="scoreRing" cx="60" cy="60" r="52" fill="none" stroke-width="10"
-                            stroke-dasharray="326.7" stroke-dashoffset="326.7" data-score="{{ last.score|stringformat:'f' }}"></circle>
-                </svg>
-                <div class="dash-ring-label">
-                    <strong>{{ last.score|floatformat:1 }}</strong>
-                    <small>/ 9 band</small>
-                </div>
-            </div>
-            <div class="dash-score-meta">
-                <span class="title">So'nggi natija</span>
-                <span class="exam" title="{{ last.exam.title }}">{{ last.exam.title }}</span>
+            <span class="title">So'nggi natija</span>
+            <span class="exam" title="{{ last.exam.title }}">{{ last.exam.title }}</span>
+            <div class="dash-score-num">
+                <strong>{{ last.score|floatformat:1 }}</strong>
                 {% if score_delta is not None %}
                     {% if score_delta > 0 %}
                     <span class="dash-delta up"><i data-lucide="trending-up" style="width:14px;"></i> +{{ score_delta|floatformat:1 }} oldingisidan</span>
@@ -349,8 +264,10 @@
                     <span class="dash-delta flat">Oldingisi bilan teng</span>
                     {% endif %}
                 {% endif %}
-                <a href="{% url 'exams:result_detail' last.pk %}" class="dash-more" style="font-size:12.5px;">Tahlilni ko'rish <i data-lucide="arrow-right"></i></a>
             </div>
+            <span class="ab-scale" style="--v:{{ last.score|stringformat:'f' }}"></span>
+            <div class="ab-scale-nums" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></div>
+            <a href="{% url 'exams:result_detail' last.pk %}" class="dash-more">Tahlilni ko'rish <i data-lucide="arrow-right"></i></a>
         </div>
         {% endwith %}
         {% else %}
@@ -383,18 +300,6 @@
         </div>
     </section>
 
-    {% if focus_section %}
-    <section class="dash-focus" aria-label="Bugungi tavsiya">
-        <div class="dash-focus-icon"><i data-lucide="target" style="width:21px;"></i></div>
-        <div class="dash-focus-copy">
-            <small>Bugungi fokus</small>
-            <b>{{ focus_section.label }} bo'limini kuchaytiring</b>
-            <p>{{ focus_section.advice }}</p>
-        </div>
-        <div class="dash-focus-score"><strong>{{ focus_section.value|floatformat:1 }}</strong><span>o'rtacha band</span></div>
-    </section>
-    {% endif %}
-
     <!-- Progress + sections -->
     <section class="dash-grid">
         <div class="dash-panel">
@@ -420,7 +325,7 @@
                 {% for bar in section_bars %}
                 <div>
                     <div class="dash-bar-row"><span>{{ bar.label }}</span><strong>{{ bar.value|floatformat:1 }}</strong></div>
-                    <div class="dash-bar"><div style="width:{{ bar.pct }}%; background:{{ bar.color }};"></div></div>
+                    <span class="ab-scale thin ink" style="--v:{{ bar.value|stringformat:'f' }}"></span>
                 </div>
                 {% endfor %}
             </div>
@@ -471,57 +376,12 @@
         {% endif %}
     </section>
 
-    <!-- Quick links -->
-    <p class="dash-section-title">Bo'limlar</p>
-    <section class="dash-links">
-        {% comment "Vaqtincha yashirilgan: Ingliz tili" %}
-        <a href="{% url 'learn:hub' %}" class="dash-link">
-            <div class="dash-stat-icon tone-sky"><i data-lucide="graduation-cap" style="width:20px;"></i></div>
-            <div class="txt">
-                <b>Ingliz tili kursi</b>
-                <span>{% if learn_due %}{{ learn_due }} ta so'z takrorlashni kutmoqda{% elif learn_streak %}<i class=lc-flame></i>&nbsp;{{ learn_streak }} kun ketma-ket{% else %}Har kuni 10 daqiqa mashq{% endif %}</span>
-            </div>
-            <i data-lucide="chevron-right" class="chev" style="width:18px;"></i>
-        </a>
-        {% endcomment %}
-        <a href="{% url 'exams_list' %}" class="dash-link">
-            <div class="dash-stat-icon tone-blue"><i data-lucide="book-open" style="width:20px;"></i></div>
-            <div class="txt"><b>Imtihonlar</b><span>Yangi mock testni boshlash</span></div>
-            <i data-lucide="chevron-right" class="chev" style="width:18px;"></i>
-        </a>
-        <a href="{% url 'rating' %}" class="dash-link">
-            <div class="dash-stat-icon tone-amber"><i data-lucide="trophy" style="width:20px;"></i></div>
-            <div class="txt"><b>Reyting</b><span>Eng yaxshi natijalar</span></div>
-            <i data-lucide="chevron-right" class="chev" style="width:18px;"></i>
-        </a>
-        <a href="{% url 'results_list' %}" class="dash-link">
-            <div class="dash-stat-icon tone-red"><i data-lucide="bar-chart-3" style="width:20px;"></i></div>
-            <div class="txt"><b>Natijalar</b><span>Barcha imtihon natijalari</span></div>
-            <i data-lucide="chevron-right" class="chev" style="width:18px;"></i>
-        </a>
-        <a href="{% url 'premium' %}" class="dash-link">
-            <div class="dash-stat-icon tone-violet"><i data-lucide="gem" style="width:20px;"></i></div>
-            <div class="txt"><b>AB Premium</b><span>{% if user.is_premium %}Faol · {{ user.premium_days_left }} kun{% elif site_settings.premium_free_now %}Yangi yil sovg'asi: {{ site_settings.premium_free_last_day|date:"j-F" }}gacha bepul{% else %}Barcha testlar va galochka{% endif %}</span></div>
-            <i data-lucide="chevron-right" class="chev" style="width:18px;"></i>
-        </a>
-    </section>
-
 </div>
 {% endblock %}
 
 {% block abjon %}{% include 'partials/abjon.html' with home=True %}{% endblock %}
 
 {% block extra_js %}
-<script>
-(function () {
-    const ring = document.getElementById('scoreRing');
-    if (ring) {
-        const full = 2 * Math.PI * 52;
-        const score = Math.max(0, Math.min(9, parseFloat(ring.dataset.score) || 0));
-        requestAnimationFrame(() => { ring.style.strokeDashoffset = full * (1 - score / 9); });
-    }
-})();
-</script>
 {% if stats.total_tests > 1 %}
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
 <script>
@@ -542,9 +402,9 @@
         data: {
             labels: {{ chart_labels|safe }},
             datasets: [
-                { label: 'Umumiy', data: {{ chart_scores|safe }}, borderColor: '#d32f2f', backgroundColor: fill, fill: true, tension: .35, borderWidth: 2.5, pointBackgroundColor: '#fff', pointBorderColor: '#d32f2f', pointBorderWidth: 2, pointRadius: 4, pointHoverRadius: 6, clip: false },
-                { label: 'Listening', data: {{ chart_listening|safe }}, borderColor: '#1565c0', tension: .35, borderWidth: 1.5, borderDash: [5, 4], pointRadius: 0, pointHoverRadius: 4, clip: false },
-                { label: 'Reading', data: {{ chart_reading|safe }}, borderColor: '#2e7d32', tension: .35, borderWidth: 1.5, borderDash: [5, 4], pointRadius: 0, pointHoverRadius: 4, clip: false },
+                { label: 'Umumiy', data: {{ chart_scores|safe }}, borderColor: '#d32f2f', backgroundColor: fill, fill: true, cubicInterpolationMode: 'monotone', borderWidth: 2.5, pointBackgroundColor: C.surface, pointBorderColor: '#d32f2f', pointBorderWidth: 2, pointRadius: 4, pointHoverRadius: 6, clip: false },
+                { label: 'Listening', data: {{ chart_listening|safe }}, borderColor: '#3f6fd8', cubicInterpolationMode: 'monotone', borderWidth: 1.5, borderDash: [5, 4], pointRadius: 0, pointHoverRadius: 4, clip: false },
+                { label: 'Reading', data: {{ chart_reading|safe }}, borderColor: '#2f9467', cubicInterpolationMode: 'monotone', borderWidth: 1.5, borderDash: [5, 4], pointRadius: 0, pointHoverRadius: 4, clip: false },
             ]
         },
         options: {

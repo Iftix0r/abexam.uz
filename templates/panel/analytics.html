@@ -7,27 +7,27 @@
 <!-- Stats -->
 <div class="grid-6-stat" style="margin-bottom:24px">
   <div class="card" style="padding:16px">
-    <div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">Foydalanuvchilar</div>
-    <div style="font-size:24px;font-weight:700;color:var(--primary)">{{ stats.total_users }}</div>
+    <div style="font-size:11px;color:var(--muted);margin-bottom:6px">Foydalanuvchilar</div>
+    <div style="font-size:24px;font-weight:700;color:var(--text)">{{ stats.total_users }}</div>
   </div>
   <div class="card" style="padding:16px">
-    <div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">Natijalar</div>
-    <div style="font-size:24px;font-weight:700;color:var(--blue)">{{ stats.total_results }}</div>
+    <div style="font-size:11px;color:var(--muted);margin-bottom:6px">Natijalar</div>
+    <div style="font-size:24px;font-weight:700;color:var(--text)">{{ stats.total_results }}</div>
   </div>
   <div class="card" style="padding:16px">
-    <div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">Daromad</div>
-    <div style="font-size:22px;font-weight:700;color:var(--green)">{{ stats.total_revenue|floatformat:0 }}</div>
+    <div style="font-size:11px;color:var(--muted);margin-bottom:6px">Daromad</div>
+    <div style="font-size:22px;font-weight:700;color:var(--text)">{{ stats.total_revenue|floatformat:0 }}</div>
   </div>
   <div class="card" style="padding:16px">
-    <div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">O'rtacha ball</div>
-    <div style="font-size:24px;font-weight:700;color:var(--yellow)">{{ stats.avg_score|floatformat:1 }}</div>
+    <div style="font-size:11px;color:var(--muted);margin-bottom:6px">O'rtacha ball</div>
+    <div style="font-size:24px;font-weight:700;color:var(--text)">{{ stats.avg_score|floatformat:1 }}</div>
   </div>
   <div class="card" style="padding:16px">
-    <div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">Faol imtihonlar</div>
+    <div style="font-size:11px;color:var(--muted);margin-bottom:6px">Faol imtihonlar</div>
     <div style="font-size:24px;font-weight:700">{{ stats.active_exams }}</div>
   </div>
   <div class="card" style="padding:16px">
-    <div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">Kutilayotgan to'lov</div>
+    <div style="font-size:11px;color:var(--muted);margin-bottom:6px">Kutilayotgan to'lov</div>
     <div style="font-size:24px;font-weight:700;color:{% if stats.pending_tx %}var(--yellow){% else %}var(--muted){% endif %}">{{ stats.pending_tx }}</div>
   </div>
 </div>
@@ -134,8 +134,8 @@ const mainChart = new Chart(mainCtx, {
     labels,
     datasets:[{
       label:'Yangi foydalanuvchilar', data:usersData,
-      borderColor:'#6366f1', backgroundColor:'rgba(99,102,241,.12)',
-      tension:.4, fill:true, pointRadius:3, pointBackgroundColor:'#6366f1'
+      borderColor:'#d32f2f', backgroundColor:'rgba(211,47,47,.08)',
+      cubicInterpolationMode:'monotone', fill:true, pointRadius:3, pointBackgroundColor:'#d32f2f'
     }]
   },
   options:{
@@ -152,7 +152,7 @@ function switchMain(type, btn){
   document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
   btn.classList.add('active');
   const map = {
-    users:{data:usersData, color:'#6366f1', label:'Yangi foydalanuvchilar'},
+    users:{data:usersData, color:'#d32f2f', label:'Yangi foydalanuvchilar'},
     results:{data:resultsData, color:'#22c55e', label:'Natijalar'},
     revenue:{data:revenueData, color:'#eab308', label:'Daromad (so\'m)'},
   };
@@ -170,7 +170,7 @@ const typeChart = new Chart(document.getElementById('typeChart').getContext('2d'
   type:'doughnut',
   data:{
     labels:{{ chart_type_labels|safe }},
-    datasets:[{data:{{ chart_type_counts|safe }}, backgroundColor:['#6366f1','#22c55e','#eab308','#ef4444','#3b82f6'], borderWidth:0, hoverOffset:6}]
+    datasets:[{data:{{ chart_type_counts|safe }}, backgroundColor:['#d32f2f','#3f6fd8','#2f9467','#d99a2b','#7b8494'], borderWidth:0, hoverOffset:6}]
   },
   options:{responsive:true,maintainAspectRatio:false,cutout:'60%',plugins:{legend:{position:'bottom',labels:{color:C.tick,font:{size:10},padding:8}},tooltip:C.tooltip}}
 });
@@ -180,7 +180,7 @@ const bandChart = new Chart(document.getElementById('bandChart').getContext('2d'
   type:'doughnut',
   data:{
     labels:{{ chart_band_labels|safe }},
-    datasets:[{data:{{ chart_band_data|safe }}, backgroundColor:['#ef4444','#f97316','#eab308','#22c55e','#6366f1'], borderWidth:0, hoverOffset:6}]
+    datasets:[{data:{{ chart_band_data|safe }}, backgroundColor:['#d32f2f','#e0793a','#d99a2b','#2f9467','#3f6fd8'], borderWidth:0, hoverOffset:6}]
   },
   options:{responsive:true,maintainAspectRatio:false,cutout:'60%',plugins:{legend:{position:'bottom',labels:{color:C.tick,font:{size:10},padding:8}},tooltip:C.tooltip}}
 });

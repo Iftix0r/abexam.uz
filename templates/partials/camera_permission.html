@@ -1,4 +1,4 @@
-{# Asks for camera permission once on entering the site, so the exam page #}
+{# Asks for camera permission on an exam's own page, so the test page      #}
 {# (which needs the webcam for proctoring) can start without surprises.   #}
 {% if user.is_authenticated and site_settings.camera_proctoring %}
 <div id="camAsk" class="cam-ask-overlay" style="display:none" role="dialog" aria-modal="true" aria-labelledby="camAskTitle">

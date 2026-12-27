@@ -24,7 +24,7 @@
 /* ── Score tiles ── */
 .g-scores{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:18px}
 .g-score{background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:12px 14px;position:relative;overflow:hidden}
-.g-score .lbl{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.g-score .lbl{font-size:11px;color:var(--muted);font-weight:600}
 .g-score .val{font-size:26px;font-weight:800;line-height:1.25;letter-spacing:-.02em}
 .g-score .sub{font-size:12px;color:var(--muted)}
 .g-score .meter{position:absolute;left:0;bottom:0;height:3px;background:var(--primary);opacity:.55;transition:width .25s}
@@ -67,7 +67,7 @@
 
 /* Scoring side */
 .g-side{position:sticky;top:124px;background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:16px}
-.small-label{font-size:11.5px;font-weight:700;color:var(--muted);margin-bottom:8px;display:flex;gap:6px;align-items:baseline;flex-wrap:wrap;text-transform:uppercase;letter-spacing:.05em}
+.small-label{font-size:11.5px;font-weight:700;color:var(--muted);margin-bottom:8px;display:flex;gap:6px;align-items:baseline;flex-wrap:wrap;}
 .crit-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}
 .crit-grid label{font-size:11.5px;color:var(--muted);display:block;margin-bottom:4px;font-weight:500}
 .crit-grid select{padding:7px 10px;font-size:14px;font-weight:600;background:var(--surface)}
@@ -115,7 +115,7 @@ a.mark:hover{outline:2px solid currentColor}
 .an-sum b{display:block;font-size:20px;color:var(--text)}
 @media(max-width:600px){.an-sum{grid-template-columns:repeat(2,1fr)}}
 .an-break{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,420px));gap:12px 40px;margin:16px 0}
-.an-break h4{font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-bottom:8px}
+.an-break h4{font-size:11.5px;color:var(--muted);margin-bottom:8px}
 .an-line{display:grid;grid-template-columns:minmax(0,1fr) 48px 90px;gap:10px;align-items:center;font-size:13px;padding:4px 0}
 .an-line span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .an-bar{height:7px;border-radius:4px;background:var(--surface2);overflow:hidden}
